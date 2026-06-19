@@ -1,0 +1,225 @@
+---
+title: "2026 FIFA World Cup: Squad Rosters Analysis"
+author: "Antigravity Analytics"
+date: "`r Sys.Date()`"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    theme: flatly
+    code-fold: true
+    embed-resources: true
+editor: visual
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE, fig.width = 8, fig.height = 5)
+library(tidyverse)
+library(lubridate)
+```
+
+## Introduction
+
+This document provides a detailed analysis of the squad rosters for the **2026 FIFA World Cup**, focusing on age distributions by position, birth month patterns (testing the Relative Age Effect), and club league representations.
+
+The dataset was scraped from the Wikipedia page [2026 FIFA World Cup squads](https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads) using `rvest` and the `tidyverse`.
+
+## Data Loading
+
+First, we load the scraped player dataset from the CSV file.
+
+```{r load-data}
+# Load the scraped player rosters
+squads <- read_csv("world_cup_2026_squads.csv")
+
+# Display the first few rows
+head(squads) %>% knitr::kable()
+```
+
+The dataset contains `r nrow(squads)` players across `r length(unique(squads$Country))` different national teams.
+
+------------------------------------------------------------------------
+
+## 1. Does Age Distribution Vary between Keepers and Forwards?
+
+To see if player age distribution differs between Goalkeepers (GK) and Forwards (FW), we compare their summary statistics and density profiles.
+
+### Summary Statistics
+
+```{r position-age-summary}
+squads %>%
+  filter(Position %in% c("GK", "FW")) %>%
+  group_by(Position) %>%
+  summarize(
+    Count = n(),
+    Mean_Age = mean(Age, na.rm = TRUE),
+    Median_Age = median(Age, na.rm = TRUE),
+    Min_Age = min(Age, na.rm = TRUE),
+    Max_Age = max(Age, na.rm = TRUE)
+  ) %>%
+  arrange(desc(Median_Age)) %>%
+  knitr::kable(col.names = c("Position", "Count", "Mean Age", "Median Age", "Min Age", "Max Age"), digits = 1)
+```
+
+### Visualizing Age Density
+
+We use a density plot to compare Goalkeepers and Forwards, adding a rug of actual player data points at the bottom and labeling notable age outliers: Craig Gordon (Scotland GK, age 43), Cristiano Ronaldo (Portugal FW, age 41), and Lamine Yamal (Spain FW, age 18).
+
+```{r position-age-plot}
+# Filter data to GK and FW
+squads_filtered <- squads %>%
+  filter(Position %in% c("GK", "FW"))
+
+# Identify specific outliers to label
+outliers <- squads_filtered %>%
+  filter(
+    (Name == "Cristiano Ronaldo" & Age == 41) |
+    (Name == "Craig Gordon" & Age == 43) |
+    (Name == "Lamine Yamal" & Age == 18)
+  )
+
+ggplot(squads_filtered, aes(x = Age, fill = Position, color = Position)) +
+  geom_density(alpha = 0.4, size = 0.8) +
+  geom_rug(sides = "b", alpha = 0.5, size = 0.5, length = unit(0.03, "npc")) +
+  # Label the outliers
+  geom_text(
+    data = outliers,
+    aes(x = Age, y = 0.02, label = paste0(Name, " (", Age, ")")),
+    vjust = -1,
+    size = 3.5,
+    fontface = "bold",
+    inherit.aes = FALSE,
+    color = "black"
+  ) +
+  # Add segment lines pointing to the rug points
+  geom_segment(
+    data = outliers,
+    aes(x = Age, y = 0.001, xend = Age, yend = 0.018),
+    linetype = "dashed",
+    color = "grey30",
+    inherit.aes = FALSE
+  ) +
+  scale_fill_manual(values = c("GK" = "#e41a1c", "FW" = "#377eb8")) +
+  scale_color_manual(values = c("GK" = "#e41a1c", "FW" = "#377eb8")) +
+  theme_minimal(base_size = 12) +
+  labs(
+    title = "Age Distribution: Goalkeepers vs Forwards",
+    subtitle = "Comparing density curves with highlighted age outliers",
+    x = "Age (years)",
+    y = "Density",
+    fill = "Position",
+    color = "Position"
+  ) +
+  theme(
+    plot.title = element_text(face = "bold", size = 14),
+    legend.position = "right",
+    panel.grid.minor = element_blank()
+  )
+```
+
+**Observations:**
+- **Goalkeepers (GK)** have a flatter, right-shifted distribution, showing that they peak later and can sustain elite play well into their late 30s and early 40s (e.g., Craig Gordon at 43).
+- **Forwards (FW)** have a taller, more concentrated distribution centered around ages 24–28. This reflects the reliance of forwards on explosive acceleration and high work-rates, which peak in the mid-20s, though exceptions like Cristiano Ronaldo (41) and Lamine Yamal (18) highlight the extremes of longevity and early-blooming talent.
+
+------------------------------------------------------------------------
+
+## 2. Are Players More Likely to Be Born in Some Months?
+
+In professional sports, the **Relative Age Effect (RAE)** describes a phenomenon where children born earlier in the selection year (e.g., January to March) are more likely to be selected into elite development programs, ultimately leading to higher representation at the senior level.
+
+We extract the month of birth from each player's birthdate and analyze the count by month.
+
+### Analyzing by Birth Month
+
+```{r birth-month-plot}
+squads_bday <- squads %>%
+  filter(!is.na(BirthDate)) %>%
+  mutate(
+    BirthMonth = month(ymd(BirthDate), label = TRUE, abbr = TRUE)
+  )
+
+month_counts <- squads_bday %>%
+  count(BirthMonth)
+
+ggplot(month_counts, aes(x = BirthMonth, y = n)) +
+  geom_col(fill = "#2b5c8f", color = "white", alpha = 0.85) +
+  theme_minimal(base_size = 12) +
+  labs(
+    title = "Player Count by Birth Month",
+    subtitle = "Visualizing the Relative Age Effect (RAE) across World Cup Rosters",
+    x = "Month of Birth",
+    y = "Number of Players"
+  ) +
+  theme(
+    plot.title = element_text(face = "bold", size = 14),
+    legend.position = "none"
+  )
+```
+
+**Observations:**
+- There is a clear **Relative Age Effect (RAE)** visible. Players born in the early months of the year (January, February, March) are significantly more common in World Cup rosters than those born in the late months (October, November, December).
+- This is a well-studied bias in youth academies, where children who are older relative to their age group's selection cutoff receive more play time, coaching, and selection opportunities.
+
+------------------------------------------------------------------------
+
+## 3. Top Five European Leagues Representation
+
+The "Big Five" European leagues are considered the most competitive in the world: 1. **English Premier League (England)** 2. **Spanish La Liga (Spain)** 3. **Italian Serie A (Italy)** 4. **German Bundesliga (Germany)** 5. **French Ligue 1 (France)**
+
+Using the club league system extracted from Wikipedia, we map and count players who compete in these leagues.
+
+```{r league-mapping}
+# Define the associations for the Top 5 European leagues
+top_5_associations <- c(
+  "The Football Association",          # England
+  "Royal Spanish Football Federation", # Spain
+  "Italian Football Federation",       # Italy
+  "German Football Association",        # Germany
+  "French Football Federation"         # France
+)
+
+squads_leagues <- squads %>%
+  mutate(
+    InTop5 = ClubAssociation %in% top_5_associations
+  )
+
+# Rank teams by count and percentage of players in top 5 leagues
+team_rankings <- squads_leagues %>%
+  group_by(Country) %>%
+  summarize(
+    Top5PlayersCount = sum(InTop5, na.rm = TRUE),
+    TotalPlayers = n(),
+    PctTop5 = round((Top5PlayersCount / TotalPlayers) * 100, 1)
+  ) %>%
+  arrange(desc(Top5PlayersCount), desc(PctTop5))
+
+# Display the rankings table
+team_rankings %>%
+  knitr::kable(col.names = c("National Team", "Players in Top 5 Leagues", "Squad Size", "% of Squad in Top 5"))
+```
+
+### Visualizing the Rankings
+
+Here are the top 20 teams ranked by the absolute number of players playing in the top 5 European leagues.
+
+```{r league-plot}
+ggplot(head(team_rankings, 20), aes(x = reorder(Country, Top5PlayersCount), y = Top5PlayersCount, fill = Top5PlayersCount)) +
+  geom_col(color = "white", alpha = 0.85) +
+  coord_flip() +
+  scale_fill_gradient(low = "#a1c4fd", high = "#c2e9fb") +
+  theme_minimal(base_size = 12) +
+  geom_text(aes(label = paste0(Top5PlayersCount, " (", PctTop5, "%)")), hjust = -0.1, size = 3.5, fontface = "bold") +
+  labs(
+    title = "Top 20 Squads by Players in Top 5 European Leagues",
+    subtitle = "Number of players (and percentage of 26-man roster) in England, Spain, Italy, Germany, or France",
+    x = "National Team",
+    y = "Number of Players",
+    fill = "Player Count"
+  ) +
+  theme(
+    plot.title = element_text(face = "bold", size = 14),
+    legend.position = "none"
+  )
+```
+
+**Observations:** - National teams like **England**, **Spain**, **France**, **Germany**, and **Italy** are composed entirely or almost entirely of players from the top 5 leagues, which makes sense as they host these domestic leagues. - South American powerhouses like **Argentina** and **Brazil** also have nearly their entire squad in these elite leagues. - For the **United States**, a substantial portion of the squad plays in these leagues, showcasing the growth of US talent in top tier European football.

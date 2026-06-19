@@ -1,0 +1,1249 @@
+Country,Number,Position,Name,BirthDate,Age,Club,ClubAssociation,Caps,Goals
+Czech Republic,1,GK,Matěj Kovář,2000-05-17,26,PSV Eindhoven,Royal Dutch Football Association,20,0
+Czech Republic,2,DF,David Zima,2000-11-08,25,Slavia Prague,Football Association of the Czech Republic,25,1
+Czech Republic,3,DF,Tomáš Holeš,1993-03-31,33,Slavia Prague,Football Association of the Czech Republic,41,2
+Czech Republic,4,DF,Robin Hranáč,2000-01-29,26,TSG Hoffenheim,German Football Association,14,1
+Czech Republic,5,DF,Vladimír Coufal,1992-08-22,33,TSG Hoffenheim,German Football Association,62,2
+Czech Republic,6,DF,Štěpán Chaloupek,2003-03-08,23,Slavia Prague,Football Association of the Czech Republic,5,0
+Czech Republic,7,DF,Ladislav Krejčí,1999-04-20,27,Wolverhampton Wanderers,The Football Association,27,5
+Czech Republic,8,MF,Vladimír Darida,1990-08-08,35,Hradec Králové,Football Association of the Czech Republic,79,8
+Czech Republic,9,FW,Adam Hložek,2002-07-25,23,TSG Hoffenheim,German Football Association,43,5
+Czech Republic,10,FW,Patrik Schick,1996-01-24,30,Bayer Leverkusen,German Football Association,53,26
+Czech Republic,11,FW,Jan Kuchta,1997-01-08,29,Sparta Prague,Football Association of the Czech Republic,31,3
+Czech Republic,12,MF,Lukáš Červ,2001-04-10,25,Viktoria Plzeň,Football Association of the Czech Republic,17,2
+Czech Republic,13,FW,Mojmír Chytil,1999-04-29,27,Slavia Prague,Football Association of the Czech Republic,22,6
+Czech Republic,14,DF,David Jurásek,2000-08-07,25,Slavia Prague,Football Association of the Czech Republic,18,1
+Czech Republic,15,FW,Pavel Šulc,2000-12-29,25,Lyon,French Football Federation,21,5
+Czech Republic,16,GK,Jindřich Staněk,1996-04-27,30,Slavia Prague,Football Association of the Czech Republic,14,0
+Czech Republic,17,MF,Lukáš Provod,1996-10-23,29,Slavia Prague,Football Association of the Czech Republic,38,3
+Czech Republic,18,MF,Michal Sadílek,1999-05-31,27,Slavia Prague,Football Association of the Czech Republic,35,1
+Czech Republic,19,FW,Tomáš Chorý,1995-01-26,31,Slavia Prague,Football Association of the Czech Republic,22,7
+Czech Republic,20,DF,Jaroslav Zelený,1992-08-20,33,Sparta Prague,Football Association of the Czech Republic,23,0
+Czech Republic,21,DF,David Douděra,1998-05-31,28,Slavia Prague,Football Association of the Czech Republic,17,2
+Czech Republic,22,MF,Tomáš Souček,1995-02-27,31,West Ham United,The Football Association,90,17
+Czech Republic,23,GK,Lukáš Horníček,2002-07-13,23,Braga,Portuguese Football Federation,1,0
+Czech Republic,24,MF,Alexandr Sojka,2003-04-02,23,Viktoria Plzeň,Football Association of the Czech Republic,2,0
+Czech Republic,25,MF,Hugo Sochůrek,2008-06-07,18,Sparta Prague,Football Association of the Czech Republic,1,0
+Czech Republic,26,FW,Denis Višinský,2003-03-21,23,Viktoria Plzeň,Football Association of the Czech Republic,2,1
+Mexico,1,GK,Raúl Rangel,2000-02-25,26,Guadalajara,Mexican Football Federation,14,0
+Mexico,2,DF,Jorge Sánchez,1997-12-10,28,PAOK,Hellenic Football Federation,59,3
+Mexico,3,DF,César Montes,1997-02-24,29,Lokomotiv Moscow,Russian Football Union,67,4
+Mexico,4,DF,Edson Álvarez,1997-10-24,28,Fenerbahçe,Turkish Football Federation,98,7
+Mexico,5,DF,Johan Vásquez,1998-10-22,27,Genoa,Italian Football Federation,46,3
+Mexico,6,MF,Érik Lira,2000-05-08,26,Cruz Azul,Mexican Football Federation,25,0
+Mexico,7,MF,Luis Romo,1995-06-05,31,Guadalajara,Mexican Football Federation,63,4
+Mexico,8,MF,Álvaro Fidalgo,1997-04-09,29,Real Betis,Royal Spanish Football Federation,4,0
+Mexico,9,FW,Raúl Jiménez,1991-05-05,35,Fulham,The Football Association,124,45
+Mexico,10,FW,Alexis Vega,1997-11-25,28,Toluca,Mexican Football Federation,52,7
+Mexico,11,FW,Santiago Giménez,2001-04-18,25,Milan,Italian Football Federation,47,6
+Mexico,12,GK,Carlos Acevedo,1996-04-19,30,Santos Laguna,Mexican Football Federation,7,0
+Mexico,13,GK,Guillermo Ochoa,1985-07-13,40,AEL Limassol,Cyprus Football Association,152,0
+Mexico,14,FW,Armando González,2003-04-20,23,Guadalajara,Mexican Football Federation,7,1
+Mexico,15,DF,Israel Reyes,2000-05-23,26,América,Mexican Football Federation,34,2
+Mexico,16,FW,Julián Quiñones,1997-03-24,29,Al-Qadsiah,Saudi Arabian Football Federation,22,2
+Mexico,17,MF,Orbelín Pineda,1996-03-24,30,AEK Athens,Hellenic Football Federation,92,12
+Mexico,18,MF,Obed Vargas,2005-08-05,20,Atlético Madrid,Royal Spanish Football Federation,6,0
+Mexico,19,MF,Gilberto Mora,2008-10-14,17,Tijuana,Mexican Football Federation,8,0
+Mexico,20,DF,Mateo Chávez,2004-05-12,22,AZ,Royal Dutch Football Association,10,0
+Mexico,21,FW,César Huerta,2000-12-03,25,Anderlecht,Royal Belgian Football Association,26,3
+Mexico,22,FW,Guillermo Martínez,1995-03-15,31,Pumas UNAM,Mexican Football Federation,12,3
+Mexico,23,DF,Jesús Gallardo,1994-08-15,31,Toluca,Mexican Football Federation,121,3
+Mexico,24,MF,Luis Chávez,1996-01-15,30,Dynamo Moscow,Russian Football Union,45,5
+Mexico,25,FW,Roberto Alvarado,1998-09-07,27,Guadalajara,Mexican Football Federation,67,5
+Mexico,26,MF,Brian Gutiérrez,2003-06-17,22,Guadalajara,Mexican Football Federation,7,2
+South Africa,1,GK,Ronwen Williams,1992-01-21,34,Mamelodi Sundowns,South African Football Association,62,0
+South Africa,2,DF,Thabang Matuludi,1999-01-14,27,Polokwane City,South African Football Association,3,0
+South Africa,3,DF,Khulumani Ndamane,2004-02-05,22,Mamelodi Sundowns,South African Football Association,5,0
+South Africa,4,MF,Teboho Mokoena,1997-01-24,29,Mamelodi Sundowns,South African Football Association,51,9
+South Africa,5,MF,Thalente Mbatha,2000-03-06,26,Orlando Pirates,South African Football Association,15,3
+South Africa,6,DF,Aubrey Modiba,1995-07-22,30,Mamelodi Sundowns,South African Football Association,44,3
+South Africa,7,FW,Oswin Appollis,2001-08-25,24,Orlando Pirates,South African Football Association,26,8
+South Africa,8,FW,Tshepang Moremi,2000-10-02,25,Orlando Pirates,South African Football Association,10,1
+South Africa,9,FW,Lyle Foster,2000-09-03,25,Burnley,The Football Association,27,10
+South Africa,10,FW,Relebohile Mofokeng,2004-10-23,21,Orlando Pirates,South African Football Association,13,0
+South Africa,11,MF,Themba Zwane,1989-08-03,36,Mamelodi Sundowns,South African Football Association,54,12
+South Africa,12,FW,Thapelo Maseko,2003-11-11,22,AEL Limassol,Cyprus Football Association,10,1
+South Africa,13,MF,Sphephelo Sithole,1999-03-03,27,Tondela,Portuguese Football Federation,28,1
+South Africa,14,DF,Mbekezeli Mbokazi,2005-09-19,20,Chicago Fire FC,United States Soccer Federation,10,1
+South Africa,15,FW,Iqraam Rayners,1995-12-19,30,Mamelodi Sundowns,South African Football Association,14,4
+South Africa,16,GK,Sipho Chaine,1996-12-14,29,Orlando Pirates,South African Football Association,4,0
+South Africa,17,FW,Evidence Makgopa,2000-06-05,26,Orlando Pirates,South African Football Association,26,6
+South Africa,18,DF,Samukele Kabini,2004-03-15,22,Molde,Norwegian Football Federation,6,0
+South Africa,19,DF,Nkosinathi Sibisi,1995-09-22,30,Orlando Pirates,South African Football Association,20,0
+South Africa,20,DF,Khuliso Mudau,1995-04-26,31,Mamelodi Sundowns,South African Football Association,32,1
+South Africa,21,DF,Ime Okon,2004-02-20,22,Hannover 96,German Football Association,8,1
+South Africa,22,GK,Ricardo Goss,1994-04-02,32,Siwelele,South African Football Association,5,0
+South Africa,23,MF,Jayden Adams,2001-05-05,25,Mamelodi Sundowns,South African Football Association,5,0
+South Africa,24,DF,Olwethu Makhanya,2004-04-30,22,Philadelphia Union,United States Soccer Federation,1,0
+South Africa,25,FW,Kamogelo Sebelebele,2002-07-21,23,Orlando Pirates,South African Football Association,3,0
+South Africa,26,DF,Bradley Cross,2001-01-30,25,Kaizer Chiefs,South African Football Association,1,0
+South Korea,1,GK,Kim Seung-gyu,1990-09-30,35,FC Tokyo,Japan Football Association,87,0
+South Korea,2,DF,Lee Han-beom,2002-06-17,23,Midtjylland,Danish Football Association,8,0
+South Korea,3,MF,Lee Gi-hyuk,2000-07-07,25,Gangwon FC,Korea Football Association,3,0
+South Korea,4,DF,Kim Min-jae,1996-11-15,29,Bayern Munich,German Football Association,79,4
+South Korea,5,DF,Kim Tae-hyeon,2000-09-17,25,Kashima Antlers,Japan Football Association,7,0
+South Korea,6,MF,Hwang In-beom,1996-09-20,29,Feyenoord,Royal Dutch Football Association,73,6
+South Korea,7,FW,Son Heung-min,1992-07-08,33,Los Angeles FC,United States Soccer Federation,144,56
+South Korea,8,MF,Paik Seung-ho,1997-03-17,29,Birmingham City,The Football Association,27,3
+South Korea,9,FW,Cho Gue-sung,1998-01-25,28,Midtjylland,Danish Football Association,44,12
+South Korea,10,MF,Lee Jae-sung,1992-08-10,33,Mainz 05,German Football Association,105,15
+South Korea,11,MF,Hwang Hee-chan,1996-01-26,30,Wolverhampton Wanderers,The Football Association,79,17
+South Korea,12,GK,Song Bum-keun,1997-10-15,28,Jeonbuk Hyundai Motors,Korea Football Association,3,0
+South Korea,13,DF,Lee Tae-seok,2002-07-28,23,Austria Wien,Austrian Football Association,15,1
+South Korea,14,DF,Cho Wi-je,2001-08-25,24,Jeonbuk Hyundai Motors,Korea Football Association,1,0
+South Korea,15,DF,Kim Moon-hwan,1995-08-01,30,Daejeon Hana Citizen,Korea Football Association,35,0
+South Korea,16,DF,Park Jin-seob,1995-10-23,30,Zhejiang,Chinese Football Association,14,1
+South Korea,17,MF,Bae Jun-ho,2003-08-21,22,Stoke City,The Football Association,13,2
+South Korea,18,FW,Oh Hyeon-gyu,2001-04-12,25,Beşiktaş,Turkish Football Federation,27,6
+South Korea,19,MF,Lee Kang-in,2001-02-19,25,Paris Saint-Germain,French Football Federation,47,11
+South Korea,20,MF,Yang Hyun-jun,2002-05-25,24,Celtic,Scottish Football Association,9,0
+South Korea,21,GK,Jo Hyeon-woo,1991-09-25,34,Ulsan HD,Korea Football Association,48,0
+South Korea,22,DF,Seol Young-woo,1998-12-05,27,Red Star Belgrade,Football Association of Serbia,34,0
+South Korea,23,DF,Jens Castrop,2003-07-29,22,Borussia Mönchengladbach,German Football Association,7,0
+South Korea,24,MF,Kim Jin-gyu,1997-02-24,29,Jeonbuk Hyundai Motors,Korea Football Association,22,3
+South Korea,25,MF,Eom Ji-sung,2002-05-09,24,Swansea City,Football Association of Wales,9,2
+South Korea,26,MF,Lee Dong-gyeong,1997-09-20,28,Ulsan HD,Korea Football Association,18,4
+Bosnia and Herzegovina,1,GK,Nikola Vasilj,1995-12-02,30,FC St. Pauli,German Football Association,26,0
+Bosnia and Herzegovina,2,DF,Nihad Mujakić,1998-04-15,28,Gaziantep,Turkish Football Federation,12,1
+Bosnia and Herzegovina,3,DF,Dennis Hadžikadunić,1998-07-09,27,Sampdoria,Italian Football Federation,32,0
+Bosnia and Herzegovina,4,DF,Tarik Muharemović,2003-02-28,23,Sassuolo,Italian Football Federation,14,1
+Bosnia and Herzegovina,5,DF,Sead Kolašinac,1993-06-20,32,Atalanta,Italian Football Federation,65,0
+Bosnia and Herzegovina,6,MF,Benjamin Tahirović,2003-03-03,23,Brøndby,Danish Football Association,28,2
+Bosnia and Herzegovina,7,DF,Amar Dedić,2002-08-18,23,Benfica,Portuguese Football Federation,28,1
+Bosnia and Herzegovina,8,MF,Armin Gigović,2002-04-06,24,Young Boys,Swiss Football Association,20,1
+Bosnia and Herzegovina,9,FW,Samed Baždar,2004-01-31,22,Jagiellonia Białystok,Polish Football Association,13,1
+Bosnia and Herzegovina,10,FW,Ermedin Demirović,1998-03-25,28,VfB Stuttgart,German Football Association,40,4
+Bosnia and Herzegovina,11,FW,Edin Džeko,1986-03-17,40,Schalke 04,German Football Association,148,73
+Bosnia and Herzegovina,12,GK,Mladen Jurkas,2007-10-07,18,Borac Banja Luka,Football Association of Bosnia and Herzegovina,0,0
+Bosnia and Herzegovina,13,MF,Ivan Bašić,2002-04-30,24,Astana,Kazakhstan Football Federation,17,0
+Bosnia and Herzegovina,14,MF,Ivan Šunjić,1996-10-09,29,Pafos,Cyprus Football Association,11,0
+Bosnia and Herzegovina,15,MF,Amar Memić,2001-01-20,25,Viktoria Plzeň,Football Association of the Czech Republic,13,1
+Bosnia and Herzegovina,16,MF,Amir Hadžiahmetović,1997-03-08,29,Hull City,The Football Association,36,0
+Bosnia and Herzegovina,17,MF,Dženis Burnić,1998-05-22,28,Karlsruher SC,German Football Association,20,0
+Bosnia and Herzegovina,18,DF,Nikola Katić,1996-10-10,29,Schalke 04,German Football Association,17,2
+Bosnia and Herzegovina,19,FW,Kerim Alajbegović,2007-09-21,18,Red Bull Salzburg,Austrian Football Association,10,1
+Bosnia and Herzegovina,20,FW,Esmir Bajraktarević,2005-03-10,21,PSV Eindhoven,Royal Dutch Football Association,16,1
+Bosnia and Herzegovina,21,DF,Stjepan Radeljić,1997-09-05,28,Rijeka,Croatian Football Federation,5,0
+Bosnia and Herzegovina,22,GK,Martin Zlomislić,1998-08-16,27,Rijeka,Croatian Football Federation,3,0
+Bosnia and Herzegovina,23,FW,Haris Tabaković,1994-06-20,31,Borussia Mönchengladbach,German Football Association,10,4
+Bosnia and Herzegovina,24,DF,Arjan Malić,2005-08-28,20,Sturm Graz,Austrian Football Association,8,0
+Bosnia and Herzegovina,25,FW,Jovo Lukić,1998-11-28,27,Universitatea Cluj,Romanian Football Federation,3,0
+Bosnia and Herzegovina,26,MF,Ermin Mahmić,2005-03-14,21,Slovan Liberec,Football Association of the Czech Republic,2,0
+Canada,1,GK,Dayne St. Clair,1997-05-09,29,Inter Miami CF,United States Soccer Federation,20,0
+Canada,2,DF,Alistair Johnston,1998-10-08,27,Celtic,Scottish Football Association,58,1
+Canada,3,DF,Alfie Jones,1997-10-07,28,Middlesbrough,The Football Association,2,0
+Canada,4,DF,Luc de Fougerolles,2005-10-12,20,Dender,Royal Belgian Football Association,13,0
+Canada,5,DF,Joel Waterman,1996-01-24,30,Chicago Fire FC,United States Soccer Federation,17,0
+Canada,6,MF,Mathieu Choinière,1999-02-07,27,Los Angeles FC,United States Soccer Federation,23,0
+Canada,7,MF,Stephen Eustáquio,1996-12-21,29,Los Angeles FC,United States Soccer Federation,56,4
+Canada,8,MF,Ismaël Koné,2002-06-16,23,Sassuolo,Italian Football Federation,40,4
+Canada,9,FW,Cyle Larin,1995-04-17,31,Southampton,The Football Association,90,30
+Canada,10,FW,Jonathan David,2000-01-14,26,Juventus,Italian Football Federation,77,39
+Canada,11,MF,Liam Millar,1999-09-27,26,Hull City,The Football Association,41,1
+Canada,12,FW,Tani Oluwaseyi,2000-05-15,26,Villarreal,Royal Spanish Football Federation,24,2
+Canada,13,DF,Derek Cornelius,1997-11-25,28,Rangers,Scottish Football Association,44,1
+Canada,14,MF,Jacob Shaffelburg,1999-11-26,26,Los Angeles FC,United States Soccer Federation,31,6
+Canada,15,DF,Moïse Bombito,2000-03-30,26,Nice,French Football Federation,20,0
+Canada,16,GK,Maxime Crépeau,1994-05-11,32,Orlando City SC,United States Soccer Federation,32,0
+Canada,17,FW,Tajon Buchanan,1999-02-08,27,Villarreal,Royal Spanish Football Federation,60,8
+Canada,18,GK,Owen Goodman,2003-11-27,22,Barnsley,The Football Association,0,0
+Canada,19,DF,Alphonso Davies,2000-11-02,25,Bayern Munich,German Football Association,58,15
+Canada,20,FW,Ali Ahmed,2000-10-10,25,Norwich City,The Football Association,24,1
+Canada,21,MF,Jonathan Osorio,1992-06-12,33,Toronto FC,Canadian Soccer Association,90,10
+Canada,22,DF,Richie Laryea,1995-01-07,31,Toronto FC,Canadian Soccer Association,75,1
+Canada,23,DF,Niko Sigur,2003-09-09,22,Hajduk Split,Croatian Football Federation,19,2
+Canada,24,FW,Promise David,2001-07-03,24,Union Saint-Gilloise,Royal Belgian Football Association,10,3
+Canada,25,MF,Nathan Saliba,2004-02-07,22,Anderlecht,Royal Belgian Football Association,15,2
+Canada,26,FW,Jayden Nelson,2002-09-26,23,Austin FC,United States Soccer Federation,14,3
+Qatar,1,GK,Mahmud Abunada,2000-02-05,26,Al-Rayyan,Qatar Football Association,5,0
+Qatar,2,DF,Pedro Miguel,1990-08-06,35,Al-Sadd,Qatar Football Association,105,3
+Qatar,3,DF,Lucas Mendes,1990-07-03,35,Al-Wakrah,Qatar Football Association,25,1
+Qatar,4,DF,Issa Laye,1997-12-22,28,Al-Arabi,Qatar Football Association,4,0
+Qatar,5,DF,Jassem Gaber,2002-02-20,24,Al-Rayyan,Qatar Football Association,32,1
+Qatar,6,MF,Abdulaziz Hatem,1990-01-01,36,Al-Rayyan,Qatar Football Association,117,11
+Qatar,7,FW,Ahmed Alaaeldin,1993-01-31,33,Al-Rayyan,Qatar Football Association,68,9
+Qatar,8,FW,Edmilson Junior,1994-08-19,31,Al-Duhail,Qatar Football Association,16,0
+Qatar,9,FW,Mohammed Muntari,1993-12-20,32,Al-Gharafa,Qatar Football Association,67,16
+Qatar,10,FW,Hassan Al-Haydos,1990-12-11,35,Al-Sadd,Qatar Football Association,186,41
+Qatar,11,FW,Akram Afif,1996-11-18,29,Al-Sadd,Qatar Football Association,125,39
+Qatar,12,MF,Karim Boudiaf,1990-09-16,35,Al-Duhail,Qatar Football Association,118,5
+Qatar,13,DF,Ayoub Al-Oui,2005-03-11,21,Al-Gharafa,Qatar Football Association,6,0
+Qatar,14,DF,Homam Ahmed,1999-08-25,26,Cultural Leonesa,Royal Spanish Football Federation,68,3
+Qatar,15,FW,Yusuf Abdurisag,1999-08-06,26,Al-Wakrah,Qatar Football Association,39,3
+Qatar,16,DF,Boualem Khoukhi,1990-07-09,35,Al-Sadd,Qatar Football Association,116,20
+Qatar,17,MF,Ahmed Al-Ganehi,2000-09-22,25,Al-Gharafa,Qatar Football Association,13,1
+Qatar,18,DF,Sultan Al-Brake,1996-04-07,30,Al-Duhail,Qatar Football Association,17,0
+Qatar,19,FW,Almoez Ali,1996-08-19,29,Al-Duhail,Qatar Football Association,115,55
+Qatar,20,MF,Ahmed Fathy,1993-01-25,33,Al-Arabi,Qatar Football Association,48,0
+Qatar,21,GK,Salah Zakaria,1999-04-24,27,Al-Duhail,Qatar Football Association,8,0
+Qatar,22,GK,Meshaal Barsham,1998-02-14,28,Al-Sadd,Qatar Football Association,52,0
+Qatar,23,MF,Assim Madibo,1996-10-22,29,Al-Wakrah,Qatar Football Association,51,0
+Qatar,24,FW,Tahsin Jamshid,2006-06-16,19,Al-Duhail,Qatar Football Association,3,0
+Qatar,25,DF,Al-Hashmi Al-Hussain,2003-08-15,22,Al-Arabi,Qatar Football Association,8,0
+Qatar,26,FW,Mohamed Manai,2002-10-25,23,Al-Shamal,Qatar Football Association,10,0
+Switzerland,1,GK,Gregor Kobel,1997-12-06,28,Borussia Dortmund,German Football Association,21,0
+Switzerland,2,DF,Miro Muheim,1998-03-24,28,Hamburger SV,German Football Association,10,0
+Switzerland,3,DF,Silvan Widmer,1993-03-05,33,Mainz 05,German Football Association,60,5
+Switzerland,4,DF,Nico Elvedi,1996-09-30,29,Borussia Mönchengladbach,German Football Association,67,3
+Switzerland,5,DF,Manuel Akanji,1995-07-19,30,Inter Milan,Italian Football Federation,81,4
+Switzerland,6,MF,Denis Zakaria,1996-11-20,29,Monaco,French Football Federation,65,3
+Switzerland,7,FW,Breel Embolo,1997-02-14,29,Rennes,French Football Federation,86,24
+Switzerland,8,MF,Remo Freuler,1992-04-15,34,Bologna,Italian Football Federation,88,11
+Switzerland,9,MF,Johan Manzambi,2005-10-14,20,SC Freiburg,German Football Association,12,3
+Switzerland,10,MF,Granit Xhaka,1992-09-27,33,Sunderland,The Football Association,146,17
+Switzerland,11,FW,Dan Ndoye,2000-10-25,25,Nottingham Forest,The Football Association,31,8
+Switzerland,12,GK,Yvon Mvogo,1994-06-06,32,Lorient,French Football Federation,13,0
+Switzerland,13,DF,Ricardo Rodriguez,1992-08-25,33,Real Betis,Royal Spanish Football Federation,138,9
+Switzerland,14,MF,Ardon Jashari,2002-07-30,23,Milan,Italian Football Federation,8,0
+Switzerland,15,MF,Djibril Sow,1997-02-06,29,Sevilla,Royal Spanish Football Federation,52,0
+Switzerland,16,FW,Christian Fassnacht,1993-11-11,32,Young Boys,Swiss Football Association,23,5
+Switzerland,17,FW,Rubén Vargas,1998-08-05,27,Sevilla,Royal Spanish Football Federation,61,11
+Switzerland,18,DF,Eray Cömert,1998-02-04,28,Valencia,Royal Spanish Football Federation,22,0
+Switzerland,19,FW,Noah Okafor,2000-05-24,26,Leeds United,The Football Association,25,2
+Switzerland,20,MF,Michel Aebischer,1997-01-06,29,Pisa,Italian Football Federation,40,2
+Switzerland,21,GK,Marvin Keller,2002-07-03,23,Young Boys,Swiss Football Association,1,0
+Switzerland,22,MF,Fabian Rieder,2002-02-16,24,FC Augsburg,German Football Association,28,1
+Switzerland,23,FW,Zeki Amdouni,2000-12-04,25,Burnley,The Football Association,29,11
+Switzerland,24,DF,Aurèle Amenda,2003-07-31,22,Eintracht Frankfurt,German Football Association,7,0
+Switzerland,25,DF,Luca Jaquez,2003-06-02,23,VfB Stuttgart,German Football Association,3,0
+Switzerland,26,FW,Cedric Itten,1996-12-27,29,Fortuna Düsseldorf,German Football Association,15,5
+Brazil,1,GK,Alisson,1992-10-02,33,Liverpool,The Football Association,78,0
+Brazil,2,MF,Éderson Silva,1999-07-07,26,Atalanta,Italian Football Federation,3,0
+Brazil,3,DF,Gabriel Magalhães,1997-12-19,28,Arsenal,The Football Association,17,1
+Brazil,4,DF,Marquinhos,1994-05-14,32,Paris Saint-Germain,French Football Federation,105,7
+Brazil,5,MF,Casemiro,1992-02-23,34,Manchester United,The Football Association,86,9
+Brazil,6,DF,Alex Sandro,1991-01-26,35,Flamengo,Brazilian Football Confederation,45,2
+Brazil,7,FW,Vinícius Júnior,2000-07-12,25,Real Madrid,Royal Spanish Football Federation,49,9
+Brazil,8,MF,Bruno Guimarães,1997-11-16,28,Newcastle United,The Football Association,43,3
+Brazil,9,FW,Matheus Cunha,1999-05-27,27,Manchester United,The Football Association,23,1
+Brazil,10,FW,Neymar,1992-02-05,34,Santos,Brazilian Football Confederation,128,79
+Brazil,11,FW,Raphinha,1996-12-14,29,Barcelona,Royal Spanish Football Federation,39,11
+Brazil,12,GK,Weverton,1987-12-13,38,Grêmio,Brazilian Football Confederation,11,0
+Brazil,13,DF,Danilo Luiz,1991-07-15,34,Flamengo,Brazilian Football Confederation,70,1
+Brazil,14,DF,Bremer,1997-03-18,29,Juventus,Italian Football Federation,8,1
+Brazil,15,DF,Léo Pereira,1996-01-31,30,Flamengo,Brazilian Football Confederation,4,0
+Brazil,16,DF,Douglas Santos,1994-03-22,32,Zenit Saint Petersburg,Russian Football Union,7,0
+Brazil,17,MF,Fabinho,1993-10-23,32,Al-Ittihad,Saudi Arabian Football Federation,33,0
+Brazil,18,MF,Danilo Santos,2001-04-29,25,Botafogo,Brazilian Football Confederation,4,2
+Brazil,19,FW,Endrick,2006-07-21,19,Lyon,French Football Federation,17,4
+Brazil,20,MF,Lucas Paquetá,1997-08-27,28,Flamengo,Brazilian Football Confederation,63,13
+Brazil,21,FW,Luiz Henrique,2001-01-02,25,Zenit Saint Petersburg,Russian Football Union,15,2
+Brazil,22,FW,Gabriel Martinelli,2001-06-18,24,Arsenal,The Football Association,23,4
+Brazil,23,GK,Ederson Moraes,1993-08-17,32,Fenerbahçe,Turkish Football Federation,32,0
+Brazil,24,DF,Roger Ibañez,1998-11-23,27,Al-Ahli,Saudi Arabian Football Federation,7,0
+Brazil,25,FW,Igor Thiago,2001-06-26,24,Brentford,The Football Association,4,2
+Brazil,26,FW,Rayan,2006-08-03,19,Bournemouth,The Football Association,2,1
+Haiti,1,GK,Johny Placide,1988-01-29,38,Bastia,French Football Federation,82,0
+Haiti,2,DF,Carlens Arcus,1996-06-28,29,Angers,French Football Federation,56,1
+Haiti,3,DF,Keeto Thermoncy,2006-03-29,20,Young Boys,Swiss Football Association,1,0
+Haiti,4,DF,Ricardo Adé,1990-05-21,36,LDU Quito,Ecuadorian Football Federation,59,2
+Haiti,5,DF,Hannes Delcroix,1999-02-28,27,Lugano,Swiss Football Association,7,0
+Haiti,6,MF,Carl Sainté,2002-08-09,23,El Paso Locomotive FC,United States Soccer Federation,26,0
+Haiti,7,FW,Derrick Etienne Jr.,1996-11-25,29,Toronto FC,Canadian Soccer Association,51,8
+Haiti,8,DF,Martin Expérience,1999-03-09,27,Nancy,French Football Federation,21,0
+Haiti,9,FW,Duckens Nazon,1994-04-07,32,Esteghlal,Football Federation Islamic Republic of Iran,82,44
+Haiti,10,MF,Jean-Ricner Bellegarde,1998-06-27,27,Wolverhampton Wanderers,The Football Association,10,0
+Haiti,11,FW,Louicius Deedson,2001-02-11,25,FC Dallas,United States Soccer Federation,32,10
+Haiti,12,GK,Alexandre Pierre,2001-02-25,25,Sochaux,French Football Federation,16,0
+Haiti,13,DF,Duke Lacroix,1993-10-14,32,Colorado Springs Switchbacks FC,United States Soccer Federation,16,3
+Haiti,14,DF,Garven Metusala,1999-12-31,26,Colorado Springs Switchbacks FC,United States Soccer Federation,16,0
+Haiti,15,FW,Ruben Providence,2001-07-07,24,Almere City,Royal Dutch Football Association,15,3
+Haiti,16,FW,Lenny Joseph,2000-10-12,25,Ferencváros,Hungarian Football Federation,2,1
+Haiti,17,MF,Danley Jean Jacques,2000-05-20,26,Philadelphia Union,United States Soccer Federation,31,6
+Haiti,18,FW,Wilson Isidor,2000-08-27,25,Sunderland,The Football Association,4,2
+Haiti,19,FW,Yassin Fortuné,1999-01-30,27,Vizela,Portuguese Football Federation,4,0
+Haiti,20,FW,Frantzdy Pierrot,1995-03-29,31,Çaykur Rizespor,Turkish Football Federation,51,34
+Haiti,21,FW,Josué Casimir,2001-09-24,24,Auxerre,French Football Federation,7,0
+Haiti,22,DF,Jean-Kévin Duverne,1997-07-12,28,Gent,Royal Belgian Football Association,17,1
+Haiti,23,GK,Josué Duverger,2000-04-27,26,Cosmos Koblenz,German Football Association,7,0
+Haiti,24,DF,Wilguens Paugain,2001-08-24,24,Zulte Waregem,Royal Belgian Football Association,8,0
+Haiti,25,MF,Dominique Simon,2000-07-29,25,Tatran Prešov,Slovak Football Association,2,0
+Haiti,26,MF,Woodensky Pierre,2004-12-30,21,Violette,Haitian Football Federation,1,0
+Morocco,1,GK,Yassine Bounou,1991-04-05,35,Al-Hilal,Saudi Arabian Football Federation,90,0
+Morocco,2,DF,Achraf Hakimi,1998-11-04,27,Paris Saint-Germain,French Football Federation,96,11
+Morocco,3,DF,Noussair Mazraoui,1997-11-14,28,Manchester United,The Football Association,45,2
+Morocco,4,MF,Sofyan Amrabat,1996-08-21,29,Real Betis,Royal Spanish Football Federation,75,0
+Morocco,5,DF,Marwane Saâdane,1992-01-17,34,Al-Fateh,Saudi Arabian Football Federation,8,0
+Morocco,6,MF,Ayyoub Bouaddi,2007-10-02,18,Lille,French Football Federation,3,0
+Morocco,7,MF,Chemsdine Talbi,2005-05-09,21,Sunderland,The Football Association,5,0
+Morocco,8,MF,Azzedine Ounahi,2000-04-19,26,Girona,Royal Spanish Football Federation,49,9
+Morocco,9,FW,Soufiane Rahimi,1996-06-02,30,Al Ain,United Arab Emirates Football Association,37,12
+Morocco,10,FW,Brahim Díaz,1999-08-03,26,Real Madrid,Royal Spanish Football Federation,26,14
+Morocco,11,MF,Ismael Saibari,2001-01-28,25,PSV Eindhoven,Royal Dutch Football Association,30,9
+Morocco,12,GK,Munir Mohamedi,1989-05-10,37,RS Berkane,Royal Moroccan Football Federation,52,0
+Morocco,13,DF,Zakaria El Ouahdi,2001-12-31,24,Genk,Royal Belgian Football Association,3,0
+Morocco,14,DF,Issa Diop,1997-01-09,29,Fulham,The Football Association,4,0
+Morocco,15,MF,Samir El Mourabet,2005-10-06,20,Strasbourg,French Football Federation,4,0
+Morocco,16,MF,Gessime Yassine,2005-11-22,20,Strasbourg,French Football Federation,4,0
+Morocco,17,FW,Amine Sbaï,2000-11-05,25,Angers,French Football Federation,2,0
+Morocco,18,DF,Chadi Riad,2003-06-17,22,Crystal Palace,The Football Association,6,1
+Morocco,19,DF,Youssef Belammari,1998-09-20,27,Al Ahly,Egyptian Football Association,18,0
+Morocco,20,FW,Ayoub El Kaabi,1993-06-25,32,Olympiacos,Hellenic Football Federation,71,35
+Morocco,21,FW,Ayoube Amaimouni,2004-11-30,21,Eintracht Frankfurt,German Football Association,2,0
+Morocco,22,GK,Ahmed Reda Tagnaouti,1996-04-05,30,AS FAR,Royal Moroccan Football Federation,3,0
+Morocco,23,MF,Bilal El Khannouss,2004-05-10,22,VfB Stuttgart,German Football Association,37,3
+Morocco,24,MF,Neil El Aynaoui,2001-07-02,24,Roma,Italian Football Federation,16,2
+Morocco,25,DF,Redouane Halhal,2003-03-05,23,Mechelen,Royal Belgian Football Association,3,0
+Morocco,26,DF,Anass Salah-Eddine,2002-01-18,24,PSV Eindhoven,Royal Dutch Football Association,9,0
+Scotland,1,GK,Angus Gunn,1996-01-22,30,Nottingham Forest,The Football Association,22,0
+Scotland,2,DF,Aaron Hickey,2002-06-10,24,Brentford,The Football Association,21,0
+Scotland,3,DF,Andy Robertson,1994-03-11,32,Liverpool,The Football Association,94,4
+Scotland,4,MF,Scott McTominay,1996-12-08,29,Napoli,Italian Football Federation,70,15
+Scotland,5,DF,Grant Hanley,1991-11-20,34,Hibernian,Scottish Football Association,68,2
+Scotland,6,DF,Kieran Tierney,1997-06-05,29,Celtic,Scottish Football Association,56,2
+Scotland,7,MF,John McGinn,1994-10-18,31,Aston Villa,The Football Association,86,20
+Scotland,8,MF,Tyler Fletcher,2007-03-19,19,Manchester United,The Football Association,2,0
+Scotland,9,FW,Lyndon Dykes,1995-10-07,30,Charlton Athletic,The Football Association,51,10
+Scotland,10,FW,Ché Adams,1996-07-13,29,Torino,Italian Football Federation,47,13
+Scotland,11,MF,Ryan Christie,1995-02-22,31,Bournemouth,The Football Association,68,10
+Scotland,12,GK,Liam Kelly,1996-01-23,30,Rangers,Scottish Football Association,3,0
+Scotland,13,DF,Jack Hendry,1995-05-07,31,Al-Ettifaq,Saudi Arabian Football Federation,38,3
+Scotland,14,FW,Ross Stewart,1996-07-11,29,Southampton,The Football Association,3,0
+Scotland,15,DF,John Souttar,1996-09-25,29,Rangers,Scottish Football Association,24,2
+Scotland,16,DF,Dominic Hyam,1995-12-20,30,Wrexham,Football Association of Wales,4,0
+Scotland,17,FW,Ben Gannon-Doak,2005-11-11,20,Bournemouth,The Football Association,14,1
+Scotland,18,FW,George Hirst,1999-02-15,27,Ipswich Town,The Football Association,10,1
+Scotland,19,MF,Lewis Ferguson,1999-08-24,26,Bologna,Italian Football Federation,24,1
+Scotland,20,FW,Lawrence Shankland,1995-08-10,30,Heart of Midlothian,Scottish Football Association,20,7
+Scotland,21,GK,Craig Gordon,1982-12-31,43,Heart of Midlothian,Scottish Football Association,84,0
+Scotland,22,DF,Nathan Patterson,2001-10-16,24,Everton,The Football Association,26,1
+Scotland,23,MF,Kenny McLean,1992-01-08,34,Norwich City,The Football Association,58,3
+Scotland,24,DF,Anthony Ralston,1998-11-16,27,Celtic,Scottish Football Association,27,1
+Scotland,25,FW,Findlay Curtis,2006-06-09,20,Kilmarnock,Scottish Football Association,3,1
+Scotland,26,DF,Scott McKenna,1996-11-12,29,Dinamo Zagreb,Croatian Football Federation,50,1
+Australia,1,GK,Mathew Ryan,1992-04-08,34,Levante,Royal Spanish Football Federation,104,0
+Australia,2,DF,Miloš Degenek,1994-04-28,32,APOEL,Cyprus Football Association,57,1
+Australia,3,DF,Alessandro Circati,2003-10-10,22,Parma,Italian Football Federation,13,1
+Australia,4,DF,Jacob Italiano,2001-07-30,24,Grazer AK,Austrian Football Association,5,0
+Australia,5,DF,Jordan Bos,2002-10-29,23,Feyenoord,Royal Dutch Football Association,27,4
+Australia,6,DF,Jason Geria,1993-05-10,33,Albirex Niigata,Japan Football Association,14,0
+Australia,7,FW,Mathew Leckie,1991-02-04,35,Melbourne City,Football Australia,80,14
+Australia,8,MF,Connor Metcalfe,1999-11-05,26,FC St. Pauli,German Football Association,36,1
+Australia,9,FW,Mohamed Touré,2004-03-26,22,Norwich City,The Football Association,10,2
+Australia,10,FW,Ajdin Hrustic,1996-07-05,29,Heracles Almelo,Royal Dutch Football Association,37,4
+Australia,11,FW,Awer Mabil,1995-09-15,30,Castellón,Royal Spanish Football Federation,38,10
+Australia,12,GK,Paul Izzo,1995-01-06,31,Randers,Danish Football Association,4,0
+Australia,13,MF,Aiden O'Neill,1998-07-04,27,New York City FC,United States Soccer Federation,31,0
+Australia,14,MF,Cammy Devlin,1998-06-07,28,Heart of Midlothian,Scottish Football Association,5,0
+Australia,15,DF,Kai Trewin,2001-05-18,25,New York City FC,United States Soccer Federation,6,0
+Australia,16,DF,Aziz Behich,1990-12-16,35,Melbourne City,Football Australia,84,3
+Australia,17,FW,Nestory Irankunda,2006-02-09,20,Watford,The Football Association,15,5
+Australia,18,GK,Patrick Beach,2003-08-06,22,Melbourne City,Football Australia,2,0
+Australia,19,DF,Harry Souttar,1998-10-22,27,Leicester City,The Football Association,38,11
+Australia,20,FW,Cristian Volpato,2003-11-15,22,Sassuolo,Italian Football Federation,1,0
+Australia,21,DF,Cameron Burgess,1995-10-21,30,Swansea City,Football Association of Wales,27,0
+Australia,22,MF,Jackson Irvine,1993-03-07,33,FC St. Pauli,German Football Association,82,14
+Australia,23,FW,Nishan Velupillay,2001-05-07,25,Melbourne Victory,Football Australia,7,3
+Australia,24,MF,Paul Okon-Engstler,2005-01-24,21,Sydney FC,Football Australia,6,0
+Australia,25,DF,Lucas Herrington,2007-09-05,18,Colorado Rapids,United States Soccer Federation,4,0
+Australia,26,FW,Tete Yengi,2000-11-28,25,Machida Zelvia,Japan Football Association,1,1
+Paraguay,1,GK,Gatito Fernández,1988-03-29,38,Cerro Porteño,Paraguayan Football Association,31,0
+Paraguay,2,DF,Gustavo Velázquez,1991-04-17,35,Cerro Porteño,Paraguayan Football Association,13,1
+Paraguay,3,DF,Omar Alderete,1996-12-26,29,Sunderland,The Football Association,36,3
+Paraguay,4,DF,Juan José Cáceres,2000-06-01,26,Dynamo Moscow,Russian Football Union,17,0
+Paraguay,5,DF,Fabián Balbuena,1991-08-23,34,Grêmio,Brazilian Football Confederation,48,2
+Paraguay,6,DF,Júnior Alonso,1993-02-09,33,Atlético Mineiro,Brazilian Football Confederation,71,3
+Paraguay,7,MF,Ramón Sosa,1999-08-31,26,Palmeiras,Brazilian Football Confederation,29,1
+Paraguay,8,MF,Diego Gómez,2003-03-27,23,Brighton & Hove Albion,The Football Association,24,3
+Paraguay,9,FW,Antonio Sanabria,1996-03-04,30,Cremonese,Italian Football Federation,48,7
+Paraguay,10,MF,Miguel Almirón,1994-02-10,32,Atlanta United FC,United States Soccer Federation,76,10
+Paraguay,11,MF,Maurício,2001-06-22,24,Palmeiras,Brazilian Football Confederation,3,0
+Paraguay,12,GK,Orlando Gill,2000-06-11,26,San Lorenzo,Argentine Football Association,6,0
+Paraguay,13,DF,José Canale,1996-07-20,29,Lanús,Argentine Football Association,2,0
+Paraguay,14,MF,Andrés Cubas,1996-05-11,30,Vancouver Whitecaps FC,Canadian Soccer Association,33,0
+Paraguay,15,DF,Gustavo Gómez,1993-05-06,33,Palmeiras,Brazilian Football Confederation,89,4
+Paraguay,16,MF,Damián Bobadilla,2001-07-11,24,São Paulo,Brazilian Football Confederation,19,1
+Paraguay,17,FW,Kaku,1995-01-11,31,Al Ain,United Arab Emirates Football Association,33,6
+Paraguay,18,FW,Álex Arce,1995-06-16,30,Independiente Rivadavia,Argentine Football Association,15,1
+Paraguay,19,FW,Julio Enciso,2004-01-23,22,Strasbourg,French Football Federation,32,4
+Paraguay,20,MF,Braian Ojeda,2000-06-27,25,Orlando City SC,United States Soccer Federation,17,0
+Paraguay,21,FW,Gabriel Ávalos,1991-07-09,34,Independiente,Argentine Football Association,23,2
+Paraguay,22,GK,Gastón Olveira,1993-04-21,33,Olimpia,Paraguayan Football Association,1,0
+Paraguay,23,MF,Matías Galarza,2002-02-11,24,Atlanta United FC,United States Soccer Federation,15,3
+Paraguay,24,MF,Gustavo Caballero,2001-09-21,24,Portsmouth,The Football Association,2,1
+Paraguay,25,FW,Isidro Pitta,1999-08-14,26,Red Bull Bragantino,Brazilian Football Confederation,5,0
+Paraguay,26,DF,Alexandro Maidana,2005-07-26,20,Talleres,Argentine Football Association,2,1
+Turkey,1,GK,Mert Günok,1989-03-01,37,Fenerbahçe,Turkish Football Federation,37,0
+Turkey,2,DF,Zeki Çelik,1997-02-17,29,Roma,Italian Football Federation,61,3
+Turkey,3,DF,Merih Demiral,1998-03-05,28,Al-Ahli,Saudi Arabian Football Federation,62,6
+Turkey,4,DF,Çağlar Söyüncü,1996-05-23,30,Fenerbahçe,Turkish Football Federation,60,2
+Turkey,5,MF,Salih Özcan,1998-01-11,28,Borussia Dortmund,German Football Association,30,1
+Turkey,6,MF,Orkun Kökçü,2000-12-29,25,Beşiktaş,Turkish Football Federation,50,4
+Turkey,7,FW,Kerem Aktürkoğlu,1998-10-21,27,Fenerbahçe,Turkish Football Federation,52,15
+Turkey,8,FW,Arda Güler,2005-02-25,21,Real Madrid,Royal Spanish Football Federation,29,6
+Turkey,9,FW,Deniz Gül,2004-07-02,21,Porto,Portuguese Football Federation,8,2
+Turkey,10,MF,Hakan Çalhanoğlu,1994-02-08,32,Inter Milan,Italian Football Federation,105,22
+Turkey,11,FW,Kenan Yıldız,2005-05-04,21,Juventus,Italian Football Federation,28,5
+Turkey,12,GK,Altay Bayındır,1998-04-14,28,Manchester United,The Football Association,12,0
+Turkey,13,DF,Eren Elmalı,2000-07-07,25,Galatasaray,Turkish Football Federation,23,0
+Turkey,14,DF,Abdülkerim Bardakcı,1994-09-07,31,Galatasaray,Turkish Football Federation,27,2
+Turkey,15,DF,Ozan Kabak,2000-03-25,26,TSG Hoffenheim,German Football Association,30,2
+Turkey,16,MF,İsmail Yüksek,1999-01-26,27,Fenerbahçe,Turkish Football Federation,32,1
+Turkey,17,FW,İrfan Can Kahveci,1995-07-15,30,Kasımpaşa,Turkish Football Federation,47,6
+Turkey,18,DF,Mert Müldür,1999-04-03,27,Fenerbahçe,Turkish Football Federation,45,3
+Turkey,19,FW,Yunus Akgün,2000-07-07,25,Galatasaray,Turkish Football Federation,19,4
+Turkey,20,DF,Ferdi Kadıoğlu,1999-10-07,26,Brighton & Hove Albion,The Football Association,30,2
+Turkey,21,FW,Barış Alper Yılmaz,2000-05-23,26,Galatasaray,Turkish Football Federation,35,4
+Turkey,22,MF,Kaan Ayhan,1994-11-10,31,Galatasaray,Turkish Football Federation,73,5
+Turkey,23,GK,Uğurcan Çakır,1996-04-05,30,Galatasaray,Turkish Football Federation,39,0
+Turkey,24,FW,Oğuz Aydın,2000-10-27,25,Fenerbahçe,Turkish Football Federation,11,0
+Turkey,25,DF,Samet Akaydin,1994-03-13,32,Çaykur Rizespor,Turkish Football Federation,19,1
+Turkey,26,FW,Can Uzun,2005-11-11,20,Eintracht Frankfurt,German Football Association,6,1
+United States,1,GK,Matt Turner,1994-06-24,31,New England Revolution,United States Soccer Federation,54,0
+United States,2,DF,Sergiño Dest,2000-11-03,25,PSV Eindhoven,Royal Dutch Football Association,39,3
+United States,3,DF,Chris Richards,2000-03-28,26,Crystal Palace,The Football Association,36,3
+United States,4,MF,Tyler Adams,1999-02-14,27,Bournemouth,The Football Association,54,2
+United States,5,DF,Antonee Robinson,1997-08-08,28,Fulham,The Football Association,54,5
+United States,6,DF,Auston Trusty,1998-08-12,27,Celtic,Scottish Football Association,8,0
+United States,7,MF,Giovanni Reyna,2002-11-13,23,Borussia Mönchengladbach,German Football Association,38,9
+United States,8,MF,Weston McKennie,1998-08-28,27,Juventus,Italian Football Federation,66,12
+United States,9,FW,Ricardo Pepi,2003-01-09,23,PSV Eindhoven,Royal Dutch Football Association,37,13
+United States,10,FW,Christian Pulisic,1998-09-18,27,Milan,Italian Football Federation,86,33
+United States,11,FW,Brenden Aaronson,2000-10-22,25,Leeds United,The Football Association,58,9
+United States,12,DF,Miles Robinson,1997-03-14,29,FC Cincinnati,United States Soccer Federation,40,3
+United States,13,DF,Tim Ream,1987-10-05,38,Charlotte FC,United States Soccer Federation,82,1
+United States,14,MF,Sebastian Berhalter,2001-05-10,25,Vancouver Whitecaps FC,Canadian Soccer Association,13,1
+United States,15,MF,Cristian Roldan,1995-06-03,31,Seattle Sounders FC,United States Soccer Federation,47,0
+United States,16,DF,Alex Freeman,2004-08-09,21,Villarreal,Royal Spanish Football Federation,17,2
+United States,17,MF,Malik Tillman,2002-05-28,24,Bayer Leverkusen,German Football Association,30,3
+United States,18,DF,Max Arfsten,2001-04-19,25,Columbus Crew,United States Soccer Federation,20,1
+United States,19,FW,Haji Wright,1998-03-27,28,Coventry City,The Football Association,20,7
+United States,20,FW,Folarin Balogun,2001-07-03,24,Monaco,French Football Federation,27,9
+United States,21,FW,Timothy Weah,2000-02-22,26,Marseille,French Football Federation,51,7
+United States,22,DF,Mark McKenzie,1999-02-25,27,Toulouse,French Football Federation,29,0
+United States,23,DF,Joe Scally,2002-12-31,23,Borussia Mönchengladbach,German Football Association,26,0
+United States,24,GK,Matt Freese,1998-09-02,27,New York City FC,United States Soccer Federation,15,0
+United States,25,GK,Chris Brady,2004-03-03,22,Chicago Fire FC,United States Soccer Federation,1,0
+United States,26,FW,Alejandro Zendejas,1998-02-07,28,América,Mexican Football Federation,14,2
+Curaçao,1,GK,Eloy Room,1989-02-06,37,Miami FC,United States Soccer Federation,71,0
+Curaçao,2,DF,Shurandy Sambo,2001-08-19,24,Sparta Rotterdam,Royal Dutch Football Association,8,0
+Curaçao,3,DF,Juriën Gaari,1993-12-23,32,Abha,Saudi Arabian Football Federation,60,1
+Curaçao,4,DF,Roshon van Eijma,1998-06-09,28,RKC Waalwijk,Royal Dutch Football Association,28,1
+Curaçao,5,DF,Sherel Floranus,1998-08-23,27,PEC Zwolle,Royal Dutch Football Association,28,0
+Curaçao,6,MF,Godfried Roemeratoe,1999-08-19,26,RKC Waalwijk,Royal Dutch Football Association,28,1
+Curaçao,7,MF,Juninho Bacuna,1997-08-07,28,Volendam,Royal Dutch Football Association,49,15
+Curaçao,8,MF,Livano Comenencia,2004-02-03,22,Zürich,Swiss Football Association,20,2
+Curaçao,9,FW,Jürgen Locadia,1993-11-07,32,Miami FC,United States Soccer Federation,13,1
+Curaçao,10,MF,Leandro Bacuna,1991-08-21,34,Iğdır,Turkish Football Federation,72,16
+Curaçao,11,FW,Jeremy Antonisse,2002-03-29,24,Kifisia,Hellenic Football Federation,27,4
+Curaçao,12,FW,Sontje Hansen,2002-05-18,24,Middlesbrough,The Football Association,6,1
+Curaçao,13,FW,Tyrese Noslin,2002-09-11,23,Telstar,Royal Dutch Football Association,7,1
+Curaçao,14,FW,Kenji Gorré,1994-09-29,31,Maccabi Haifa,Israel Football Association,38,6
+Curaçao,15,MF,Ar'jany Martha,2003-09-04,22,Rotherham United,The Football Association,9,2
+Curaçao,16,FW,Jearl Margaritha,2000-04-10,26,Beveren,Royal Belgian Football Association,22,5
+Curaçao,17,FW,Brandley Kuwas,1992-09-19,33,Volendam,Royal Dutch Football Association,35,2
+Curaçao,18,DF,Armando Obispo,1999-03-05,27,PSV Eindhoven,Royal Dutch Football Association,6,0
+Curaçao,19,FW,Gervane Kastaneer,1996-06-09,30,Terengganu,Football Association of Malaysia,29,9
+Curaçao,20,DF,Joshua Brenet,1994-03-20,32,Kayserispor,Turkish Football Federation,18,2
+Curaçao,21,MF,Tahith Chong,1999-12-04,26,Sheffield United,The Football Association,6,3
+Curaçao,22,MF,Kevin Felida,1999-11-11,26,Den Bosch,Royal Dutch Football Association,19,1
+Curaçao,23,DF,Riechedly Bazoer,1996-10-12,29,Konyaspor,Turkish Football Federation,5,0
+Curaçao,24,DF,Deveron Fonville,2003-05-16,23,NEC,Royal Dutch Football Association,2,0
+Curaçao,25,GK,Tyrick Bodak,2002-05-15,24,Telstar,Royal Dutch Football Association,4,0
+Curaçao,26,GK,Trevor Doornbusch,1999-07-06,26,VVV-Venlo,Royal Dutch Football Association,8,0
+Ecuador,1,GK,Hernán Galíndez,1987-03-30,39,Huracán,Argentine Football Association,35,0
+Ecuador,2,DF,Félix Torres,1997-01-11,29,Internacional,Brazilian Football Confederation,49,5
+Ecuador,3,DF,Piero Hincapié,2002-01-09,24,Arsenal,The Football Association,52,3
+Ecuador,4,DF,Joel Ordóñez,2004-04-21,22,Club Brugge,Royal Belgian Football Association,17,0
+Ecuador,5,MF,Jordy Alcívar,1999-08-05,26,Independiente del Valle,Ecuadorian Football Federation,11,1
+Ecuador,6,DF,Willian Pacho,2001-10-16,24,Paris Saint-Germain,French Football Federation,34,2
+Ecuador,7,DF,Pervis Estupiñán,1998-01-21,28,Milan,Italian Football Federation,54,5
+Ecuador,8,MF,Anthony Valencia,2003-07-21,22,Antwerp,Royal Belgian Football Association,3,1
+Ecuador,9,FW,John Yeboah,2000-06-23,25,Venezia,Italian Football Federation,23,3
+Ecuador,10,MF,Kendry Páez,2007-05-04,19,River Plate,Argentine Football Association,26,2
+Ecuador,11,FW,Kevin Rodríguez,2000-03-04,26,Union Saint-Gilloise,Royal Belgian Football Association,31,2
+Ecuador,12,GK,Moisés Ramírez,2000-09-09,25,Kifisia,Hellenic Football Federation,7,0
+Ecuador,13,FW,Enner Valencia,1989-11-04,36,Pachuca,Mexican Football Federation,105,49
+Ecuador,14,MF,Alan Minda,2003-05-14,23,Atlético Mineiro,Brazilian Football Confederation,20,2
+Ecuador,15,MF,Pedro Vite,2002-03-09,24,Pumas UNAM,Mexican Football Federation,17,1
+Ecuador,16,FW,Jordy Caicedo,1997-11-18,28,Huracán,Argentine Football Association,20,4
+Ecuador,17,DF,Ángelo Preciado,1998-02-18,28,Atlético Mineiro,Brazilian Football Confederation,55,0
+Ecuador,18,MF,Denil Castillo,2004-03-24,22,Midtjylland,Danish Football Association,5,0
+Ecuador,19,FW,Gonzalo Plata,2000-11-01,25,Flamengo,Brazilian Football Confederation,50,8
+Ecuador,20,FW,Nilson Angulo,2003-06-19,22,Sunderland,The Football Association,14,2
+Ecuador,21,MF,Alan Franco,1998-08-21,27,Atlético Mineiro,Brazilian Football Confederation,58,1
+Ecuador,22,GK,Gonzalo Valle,1996-02-28,30,LDU Quito,Ecuadorian Football Federation,4,0
+Ecuador,23,MF,Moisés Caicedo,2001-11-02,24,Chelsea,The Football Association,61,3
+Ecuador,24,FW,Jeremy Arévalo,2005-03-19,21,VfB Stuttgart,German Football Association,4,0
+Ecuador,25,DF,Jackson Porozo,2000-08-04,25,Tijuana,Mexican Football Federation,10,1
+Ecuador,26,DF,Yaimar Medina,2004-11-05,21,Genk,Royal Belgian Football Association,6,0
+Germany,1,GK,Manuel Neuer,1986-03-27,40,Bayern Munich,German Football Association,124,0
+Germany,2,DF,Antonio Rüdiger,1993-03-03,33,Real Madrid,Royal Spanish Football Federation,82,3
+Germany,3,DF,Waldemar Anton,1996-07-20,29,Borussia Dortmund,German Football Association,13,0
+Germany,4,DF,Jonathan Tah,1996-02-11,30,Bayern Munich,German Football Association,47,1
+Germany,5,MF,Aleksandar Pavlović,2004-05-03,22,Bayern Munich,German Football Association,11,1
+Germany,6,DF,Joshua Kimmich,1995-02-08,31,Bayern Munich,German Football Association,110,10
+Germany,7,FW,Kai Havertz,1999-06-11,27,Arsenal,The Football Association,58,22
+Germany,8,MF,Leon Goretzka,1995-02-06,31,Bayern Munich,German Football Association,70,15
+Germany,9,MF,Jamie Leweling,2001-02-26,25,VfB Stuttgart,German Football Association,5,1
+Germany,10,MF,Jamal Musiala,2003-02-26,23,Bayern Munich,German Football Association,42,9
+Germany,11,FW,Nick Woltemade,2002-02-14,24,Newcastle United,The Football Association,11,4
+Germany,12,GK,Oliver Baumann,1990-06-02,36,TSG Hoffenheim,German Football Association,13,0
+Germany,13,MF,Pascal Groß,1991-06-15,34,Brighton & Hove Albion,The Football Association,18,1
+Germany,14,FW,Maximilian Beier,2002-10-17,23,Borussia Dortmund,German Football Association,9,0
+Germany,15,DF,Nico Schlotterbeck,1999-12-01,26,Borussia Dortmund,German Football Association,27,0
+Germany,16,MF,Angelo Stiller,2001-04-04,25,VfB Stuttgart,German Football Association,8,0
+Germany,17,MF,Florian Wirtz,2003-05-03,23,Liverpool,The Football Association,41,11
+Germany,18,DF,Nathaniel Brown,2003-06-16,22,Eintracht Frankfurt,German Football Association,5,0
+Germany,19,MF,Leroy Sané,1996-01-11,30,Galatasaray,Turkish Football Federation,76,17
+Germany,20,MF,Nadiem Amiri,1996-10-27,29,Mainz 05,German Football Association,11,1
+Germany,21,GK,Alexander Nübel,1996-09-30,29,VfB Stuttgart,German Football Association,3,0
+Germany,22,DF,David Raum,1998-04-22,28,RB Leipzig,German Football Association,37,1
+Germany,23,MF,Felix Nmecha,2000-10-10,25,Borussia Dortmund,German Football Association,8,1
+Germany,24,DF,Malick Thiaw,2001-08-08,24,Newcastle United,The Football Association,5,0
+Germany,25,MF,Assan Ouédraogo,2006-05-09,20,RB Leipzig,German Football Association,1,1
+Germany,26,FW,Deniz Undav,1996-07-19,29,VfB Stuttgart,German Football Association,9,6
+Ivory Coast,1,GK,Yahia Fofana,2000-08-21,25,Çaykur Rizespor,Turkish Football Federation,35,0
+Ivory Coast,2,DF,Ousmane Diomande,2003-12-04,22,Sporting CP,Portuguese Football Federation,15,1
+Ivory Coast,3,DF,Ghislain Konan,1995-12-27,30,Gil Vicente,Portuguese Football Federation,54,0
+Ivory Coast,4,MF,Jean Michaël Seri,1991-07-19,34,Maribor,Football Association of Slovenia,65,4
+Ivory Coast,5,DF,Wilfried Singo,2000-12-25,25,Galatasaray,Turkish Football Federation,34,1
+Ivory Coast,6,MF,Seko Fofana,1995-05-07,31,Porto,Portuguese Football Federation,33,7
+Ivory Coast,7,DF,Odilon Kossounou,2001-01-04,25,Atalanta,Italian Football Federation,36,0
+Ivory Coast,8,MF,Franck Kessié,1996-12-19,29,Al-Ahli,Saudi Arabian Football Federation,102,15
+Ivory Coast,9,FW,Ange-Yoan Bonny,2003-10-25,22,Inter Milan,Italian Football Federation,1,0
+Ivory Coast,10,FW,Simon Adingra,2002-01-01,24,Monaco,French Football Federation,29,5
+Ivory Coast,11,FW,Yan Diomande,2006-11-14,19,RB Leipzig,German Football Association,10,3
+Ivory Coast,12,FW,Elye Wahi,2003-01-02,23,Nice,French Football Federation,2,0
+Ivory Coast,13,DF,Christopher Opéri,1997-04-29,29,İstanbul Başakşehir,Turkish Football Federation,12,0
+Ivory Coast,14,FW,Oumar Diakité,2003-12-20,22,Cercle Brugge,Royal Belgian Football Association,30,6
+Ivory Coast,15,FW,Amad Diallo,2002-07-11,23,Manchester United,The Football Association,19,6
+Ivory Coast,16,GK,Mohamed Koné,2002-03-07,24,Charleroi,Royal Belgian Football Association,0,0
+Ivory Coast,17,DF,Guéla Doué,2002-10-17,23,Strasbourg,French Football Federation,20,3
+Ivory Coast,18,MF,Ibrahim Sangaré,1997-12-02,28,Nottingham Forest,The Football Association,57,12
+Ivory Coast,19,FW,Nicolas Pépé,1995-05-29,31,Villarreal,Royal Spanish Football Federation,56,12
+Ivory Coast,20,DF,Emmanuel Agbadou,1997-06-17,28,Beşiktaş,Turkish Football Federation,20,2
+Ivory Coast,21,DF,Evan Ndicka,1999-08-20,26,Roma,Italian Football Federation,28,0
+Ivory Coast,22,FW,Evann Guessand,2001-07-01,24,Crystal Palace,The Football Association,21,4
+Ivory Coast,23,GK,Alban Lafont,1999-01-23,27,Panathinaikos,Hellenic Football Federation,4,0
+Ivory Coast,24,FW,Bazoumana Touré,2006-03-02,20,TSG Hoffenheim,German Football Association,6,2
+Ivory Coast,25,MF,Parfait Guiagon,2001-02-22,25,Charleroi,Royal Belgian Football Association,5,0
+Ivory Coast,26,MF,Christ Inao Oulaï,2006-04-06,20,Trabzonspor,Turkish Football Federation,9,0
+Japan,1,GK,Zion Suzuki,2002-08-21,23,Parma,Italian Football Federation,24,0
+Japan,2,DF,Yukinari Sugawara,2000-06-28,25,Werder Bremen,German Football Association,21,2
+Japan,3,DF,Shōgo Taniguchi,1991-07-15,34,Sint-Truiden,Royal Belgian Football Association,38,1
+Japan,4,DF,Kō Itakura,1997-01-27,29,Ajax,Royal Dutch Football Association,40,2
+Japan,5,DF,Yūto Nagatomo,1986-09-12,39,FC Tokyo,Japan Football Association,145,4
+Japan,6,FW,Shūto Machino,1999-09-30,26,Borussia Mönchengladbach,German Football Association,14,5
+Japan,7,MF,Ao Tanaka,1998-09-10,27,Leeds United,The Football Association,38,8
+Japan,8,MF,Takefusa Kubo,2001-06-04,25,Real Sociedad,Royal Spanish Football Federation,49,7
+Japan,9,FW,Keisuke Gotō,2005-06-03,21,Sint-Truiden,Royal Belgian Football Association,4,0
+Japan,10,MF,Ritsu Dōan,1998-06-16,27,Eintracht Frankfurt,German Football Association,65,11
+Japan,11,MF,Daizen Maeda,1997-10-20,28,Celtic,Scottish Football Association,27,4
+Japan,12,GK,Keisuke Ōsako,1999-07-28,26,Sanfrecce Hiroshima,Japan Football Association,11,0
+Japan,13,MF,Keito Nakamura,2000-07-28,25,Reims,French Football Federation,25,10
+Japan,14,MF,Junya Itō,1993-03-09,33,Genk,Royal Belgian Football Association,69,15
+Japan,15,MF,Daichi Kamada,1996-08-05,29,Crystal Palace,The Football Association,49,12
+Japan,16,DF,Tsuyoshi Watanabe,1997-02-05,29,Feyenoord,Royal Dutch Football Association,11,0
+Japan,17,MF,Yuito Suzuki,2001-10-25,24,SC Freiburg,German Football Association,6,0
+Japan,18,FW,Ayase Ueda,1998-08-28,27,Feyenoord,Royal Dutch Football Association,39,16
+Japan,19,FW,Kōki Ogawa,1997-08-08,28,NEC,Royal Dutch Football Association,15,11
+Japan,20,DF,Ayumu Seko,2000-06-07,26,Le Havre,French Football Federation,14,0
+Japan,21,DF,Hiroki Itō,1999-05-12,27,Bayern Munich,German Football Association,24,1
+Japan,22,DF,Takehiro Tomiyasu,1998-11-05,27,Ajax,Royal Dutch Football Association,43,1
+Japan,23,GK,Tomoki Hayakawa,1999-03-03,27,Kashima Antlers,Japan Football Association,4,0
+Japan,24,MF,Kaishū Sano,2000-12-30,25,Mainz 05,German Football Association,13,0
+Japan,25,DF,Junnosuke Suzuki,2003-07-12,22,Copenhagen,Danish Football Association,6,0
+Japan,26,FW,Kento Shiogai,2005-03-26,21,VfL Wolfsburg,German Football Association,2,0
+Netherlands,1,GK,Bart Verbruggen,2002-08-18,23,Brighton & Hove Albion,The Football Association,29,0
+Netherlands,2,DF,Lutsharel Geertruida,2000-07-18,25,Sunderland,The Football Association,21,0
+Netherlands,3,MF,Marten de Roon,1991-03-29,35,Atalanta,Italian Football Federation,43,1
+Netherlands,4,DF,Virgil van Dijk,1991-07-08,34,Liverpool,The Football Association,92,12
+Netherlands,5,DF,Nathan Aké,1995-02-18,31,Manchester City,The Football Association,59,5
+Netherlands,6,DF,Jan Paul van Hecke,2000-06-08,26,Brighton & Hove Albion,The Football Association,12,0
+Netherlands,7,MF,Justin Kluivert,1999-05-05,27,Bournemouth,The Football Association,12,0
+Netherlands,8,MF,Ryan Gravenberch,2002-05-16,24,Liverpool,The Football Association,27,1
+Netherlands,9,FW,Wout Weghorst,1992-08-07,33,Ajax,Royal Dutch Football Association,52,14
+Netherlands,10,FW,Memphis Depay,1994-02-13,32,Corinthians,Brazilian Football Confederation,109,55
+Netherlands,11,FW,Cody Gakpo,1999-05-07,27,Liverpool,The Football Association,50,21
+Netherlands,12,DF,Mats Wieffer,1999-11-16,26,Brighton & Hove Albion,The Football Association,15,1
+Netherlands,13,GK,Robin Roefs,2003-01-17,23,Sunderland,The Football Association,1,0
+Netherlands,14,MF,Tijjani Reijnders,1998-07-29,27,Manchester City,The Football Association,32,7
+Netherlands,15,DF,Micky van de Ven,2001-04-19,25,Tottenham Hotspur,The Football Association,21,1
+Netherlands,16,MF,Guus Til,1997-12-22,28,PSV Eindhoven,Royal Dutch Football Association,7,1
+Netherlands,17,FW,Noa Lang,1999-06-17,26,Galatasaray,Turkish Football Federation,15,3
+Netherlands,18,FW,Donyell Malen,1999-01-19,27,Roma,Italian Football Federation,53,13
+Netherlands,19,FW,Brian Brobbey,2002-02-01,24,Sunderland,The Football Association,12,1
+Netherlands,20,MF,Teun Koopmeiners,1998-02-28,28,Juventus,Italian Football Federation,28,3
+Netherlands,21,MF,Frenkie de Jong,1997-05-12,29,Barcelona,Royal Spanish Football Federation,66,2
+Netherlands,22,DF,Denzel Dumfries,1996-04-18,30,Inter Milan,Italian Football Federation,72,11
+Netherlands,23,GK,Mark Flekken,1993-06-13,32,Bayer Leverkusen,German Football Association,12,0
+Netherlands,24,FW,Crysencio Summerville,2001-10-30,24,West Ham United,The Football Association,2,0
+Netherlands,25,DF,Jorrel Hato,2006-03-07,20,Chelsea,The Football Association,8,0
+Netherlands,26,MF,Quinten Timber,2001-06-17,24,Marseille,French Football Federation,11,1
+Sweden,1,GK,Jacob Widell Zetterström,1998-07-11,27,Derby County,The Football Association,3,0
+Sweden,2,DF,Gustaf Lagerbielke,2000-04-10,26,Braga,Portuguese Football Federation,11,2
+Sweden,3,DF,Victor Lindelöf,1994-07-17,31,Aston Villa,The Football Association,76,3
+Sweden,4,DF,Isak Hien,1999-01-13,27,Atalanta,Italian Football Federation,29,0
+Sweden,5,DF,Gabriel Gudmundsson,1999-04-29,27,Leeds United,The Football Association,24,0
+Sweden,6,DF,Herman Johansson,1997-10-16,28,FC Dallas,United States Soccer Federation,3,0
+Sweden,7,MF,Lucas Bergvall,2006-02-02,20,Tottenham Hotspur,The Football Association,10,0
+Sweden,8,DF,Daniel Svensson,2002-02-12,24,Borussia Dortmund,German Football Association,13,0
+Sweden,9,FW,Alexander Isak,1999-09-21,26,Liverpool,The Football Association,58,17
+Sweden,10,MF,Benjamin Nygren,2001-07-08,24,Celtic,Scottish Football Association,11,3
+Sweden,11,FW,Anthony Elanga,2002-04-27,24,Newcastle United,The Football Association,30,6
+Sweden,12,GK,Viktor Johansson,1998-09-14,27,Stoke City,The Football Association,12,0
+Sweden,13,MF,Ken Sema,1993-09-30,32,Pafos,Cyprus Football Association,33,5
+Sweden,14,DF,Hjalmar Ekdal,1998-10-21,27,Burnley,The Football Association,13,0
+Sweden,15,DF,Carl Starfelt,1995-06-01,31,Celta Vigo,Royal Spanish Football Federation,18,0
+Sweden,16,MF,Jesper Karlström,1995-06-21,30,Udinese,Italian Football Federation,25,0
+Sweden,17,FW,Viktor Gyökeres,1998-06-04,28,Arsenal,The Football Association,33,20
+Sweden,18,MF,Yasin Ayari,2003-10-06,22,Brighton & Hove Albion,The Football Association,21,3
+Sweden,19,MF,Mattias Svanberg,1999-01-05,27,VfL Wolfsburg,German Football Association,41,2
+Sweden,20,DF,Eric Smith,1997-01-08,29,FC St. Pauli,German Football Association,2,0
+Sweden,21,DF,Alexander Bernhardsson,1998-09-08,27,Holstein Kiel,German Football Association,11,0
+Sweden,22,MF,Besfort Zeneli,2002-11-21,23,Union Saint-Gilloise,Royal Belgian Football Association,8,0
+Sweden,23,GK,Kristoffer Nordfeldt,1989-06-23,36,AIK,Swedish Football Association,21,0
+Sweden,24,DF,Elliot Stroud,2002-06-22,23,Mjällby AIF,Swedish Football Association,1,0
+Sweden,25,FW,Gustaf Nilsson,1997-05-23,29,Club Brugge,Royal Belgian Football Association,10,4
+Sweden,26,FW,Taha Ali,1998-07-01,27,Malmö FF,Swedish Football Association,2,0
+Tunisia,1,GK,Mouhib Chamakh,2001-08-25,24,Club Africain,Tunisian Football Federation,3,0
+Tunisia,2,DF,Ali Abdi,1993-12-20,32,Nice,French Football Federation,46,7
+Tunisia,3,DF,Montassar Talbi,1998-05-26,28,Lorient,French Football Federation,64,4
+Tunisia,4,DF,Omar Rekik,2001-12-20,24,Maribor,Football Association of Slovenia,6,0
+Tunisia,5,DF,Adem Arous,2004-07-17,21,Kasımpaşa,Turkish Football Federation,2,0
+Tunisia,6,DF,Dylan Bronn,1995-06-19,30,Servette,Swiss Football Association,52,2
+Tunisia,7,FW,Elias Achouri,1999-02-10,27,Copenhagen,Danish Football Association,30,4
+Tunisia,8,FW,Elias Saad,1999-12-27,26,Hannover 96,German Football Association,15,4
+Tunisia,9,FW,Hazem Mastouri,1997-06-18,28,Dynamo Makhachkala,Russian Football Union,19,4
+Tunisia,10,MF,Hannibal Mejbri,2003-01-21,23,Burnley,The Football Association,45,1
+Tunisia,11,MF,Ismaël Gharbi,2004-04-10,22,FC Augsburg,German Football Association,17,2
+Tunisia,12,DF,Mortadha Ben Ouanes,1994-07-02,31,Kasımpaşa,Turkish Football Federation,18,0
+Tunisia,13,MF,Rani Khedira,1994-01-27,32,Union Berlin,German Football Association,3,0
+Tunisia,14,MF,Khalil Ayari,2005-02-02,21,Paris Saint-Germain,French Football Federation,4,0
+Tunisia,15,MF,Hadj Mahmoud,2000-04-24,26,Lugano,Swiss Football Association,9,0
+Tunisia,16,GK,Aymen Dahmen,1997-01-28,29,CS Sfaxien,Tunisian Football Federation,37,0
+Tunisia,17,MF,Ellyes Skhiri,1995-05-10,31,Eintracht Frankfurt,German Football Association,83,4
+Tunisia,18,FW,Rayan Elloumi,2007-09-17,18,Vancouver Whitecaps FC,Canadian Soccer Association,4,0
+Tunisia,19,FW,Firas Chaouat,1996-05-08,30,Club Africain,Tunisian Football Federation,30,6
+Tunisia,20,DF,Yan Valery,1999-02-22,27,Young Boys,Swiss Football Association,22,0
+Tunisia,21,DF,Mohamed Amine Ben Hamida,1995-12-15,30,Espérance de Tunis,Tunisian Football Federation,13,0
+Tunisia,22,GK,Sabri Ben Hessen,1996-06-13,29,Étoile du Sahel,Tunisian Football Federation,2,0
+Tunisia,23,DF,Moutaz Neffati,2004-09-04,21,IFK Norrköping,Swedish Football Association,5,0
+Tunisia,24,DF,Raed Chikhaoui,2004-06-09,22,US Monastir,Tunisian Football Federation,0,0
+Tunisia,25,MF,Anis Ben Slimane,2001-03-16,25,Norwich City,The Football Association,41,4
+Tunisia,26,MF,Sebastian Tounekti,2002-07-13,23,Celtic,Scottish Football Association,12,1
+Belgium,1,GK,Thibaut Courtois,1992-05-11,34,Real Madrid,Royal Spanish Football Federation,109,0
+Belgium,2,DF,Zeno Debast,2003-10-24,22,Sporting CP,Portuguese Football Federation,26,1
+Belgium,3,DF,Arthur Theate,2000-05-25,26,Eintracht Frankfurt,German Football Association,33,1
+Belgium,4,DF,Brandon Mechele,1993-01-28,33,Club Brugge,Royal Belgian Football Association,9,1
+Belgium,5,DF,Maxim De Cuyper,2000-12-22,25,Brighton & Hove Albion,The Football Association,19,4
+Belgium,6,MF,Axel Witsel,1989-01-12,37,Girona,Royal Spanish Football Federation,138,12
+Belgium,7,MF,Kevin De Bruyne,1991-06-28,34,Napoli,Italian Football Federation,119,37
+Belgium,8,MF,Youri Tielemans,1997-05-07,29,Aston Villa,The Football Association,85,13
+Belgium,9,FW,Romelu Lukaku,1993-05-13,33,Napoli,Italian Football Federation,126,90
+Belgium,10,FW,Leandro Trossard,1994-12-04,31,Arsenal,The Football Association,51,12
+Belgium,11,FW,Jérémy Doku,2002-05-27,24,Manchester City,The Football Association,43,7
+Belgium,12,GK,Senne Lammens,2002-07-07,23,Manchester United,The Football Association,2,0
+Belgium,13,GK,Mike Penders,2005-07-31,20,Strasbourg,French Football Federation,0,0
+Belgium,14,FW,Dodi Lukébakio,1997-09-24,28,Benfica,Portuguese Football Federation,30,6
+Belgium,15,DF,Thomas Meunier,1991-09-12,34,Lille,French Football Federation,80,10
+Belgium,16,DF,Koni De Winter,2002-06-12,23,Milan,Italian Football Federation,8,0
+Belgium,17,FW,Charles De Ketelaere,2001-03-10,25,Atalanta,Italian Football Federation,30,6
+Belgium,18,DF,Joaquin Seys,2005-03-28,21,Club Brugge,Royal Belgian Football Association,5,0
+Belgium,19,MF,Diego Moreira,2004-08-06,21,Strasbourg,French Football Federation,3,0
+Belgium,20,MF,Hans Vanaken,1992-08-24,33,Club Brugge,Royal Belgian Football Association,34,7
+Belgium,21,DF,Timothy Castagne,1995-12-05,30,Fulham,The Football Association,63,2
+Belgium,22,MF,Alexis Saelemaekers,1999-06-27,26,Milan,Italian Football Federation,24,2
+Belgium,23,MF,Nicolas Raskin,2001-02-23,25,Rangers,Scottish Football Association,13,2
+Belgium,24,MF,Amadou Onana,2001-08-16,24,Aston Villa,The Football Association,29,1
+Belgium,25,DF,Nathan Ngoy,2003-06-10,23,Lille,French Football Federation,4,0
+Belgium,26,FW,Matias Fernandez-Pardo,2005-02-03,21,Lille,French Football Federation,2,0
+Egypt,1,GK,Mohamed El Shenawy,1988-12-18,37,Al Ahly,Egyptian Football Association,76,0
+Egypt,2,DF,Yasser Ibrahim,1993-02-10,33,Al Ahly,Egyptian Football Association,17,1
+Egypt,3,DF,Mohamed Hany,1996-02-02,30,Al Ahly,Egyptian Football Association,42,0
+Egypt,4,DF,Hossam Abdelmaguid,2001-04-30,25,Zamalek,Egyptian Football Association,13,0
+Egypt,5,DF,Ramy Rabia,1993-05-20,33,Al Ain,United Arab Emirates Football Association,44,5
+Egypt,6,DF,Mohamed Abdelmonem,1999-02-01,27,Nice,French Football Federation,36,3
+Egypt,7,FW,Trézéguet,1994-10-01,31,Al Ahly,Egyptian Football Association,96,23
+Egypt,8,MF,Emam Ashour,1998-02-20,28,Al Ahly,Egyptian Football Association,29,0
+Egypt,9,FW,Hamza Abdelkarim,2008-01-01,18,Barcelona B,Royal Spanish Football Federation,2,0
+Egypt,10,FW,Mohamed Salah,1992-06-15,33,Liverpool,The Football Association,116,67
+Egypt,11,MF,Mostafa Ziko,1997-04-27,29,Pyramids,Egyptian Football Association,2,2
+Egypt,12,FW,Haissem Hassan,2002-02-08,24,Oviedo,Royal Spanish Football Federation,4,0
+Egypt,13,DF,Ahmed Fatouh,1998-03-22,28,Zamalek,Egyptian Football Association,39,1
+Egypt,14,MF,Hamdy Fathy,1994-09-29,31,Al-Wakrah,Qatar Football Association,63,3
+Egypt,15,DF,Karim Hafez,1996-03-12,30,Pyramids,Egyptian Football Association,9,0
+Egypt,16,GK,El Mahdy Soliman,1987-06-08,39,Zamalek,Egyptian Football Association,0,0
+Egypt,17,MF,Mohanad Lasheen,1996-05-29,30,Pyramids,Egyptian Football Association,23,0
+Egypt,18,MF,Nabil Emad,1996-04-06,30,Al-Najma,Saudi Arabian Football Federation,12,0
+Egypt,19,MF,Marwan Attia,1998-08-01,27,Al Ahly,Egyptian Football Association,34,1
+Egypt,20,FW,Ibrahim Adel,2001-04-23,25,Nordsjælland,Danish Football Association,24,3
+Egypt,21,MF,Mahmoud Saber,2001-07-30,24,ZED,Egyptian Football Association,15,1
+Egypt,22,FW,Omar Marmoush,1999-02-07,27,Manchester City,The Football Association,50,11
+Egypt,23,GK,Mostafa Shobeir,2000-05-15,26,Al Ahly,Egyptian Football Association,9,0
+Egypt,24,DF,Tarek Alaa,2002-01-05,24,ZED,Egyptian Football Association,3,0
+Egypt,25,FW,Zizo,1996-01-10,30,Al Ahly,Egyptian Football Association,63,5
+Egypt,26,GK,Mohamed Alaa,1999-01-01,27,El Gouna,Egyptian Football Association,0,0
+Iran,1,GK,Alireza Beiranvand,1992-09-21,33,Tractor,Football Federation Islamic Republic of Iran,86,0
+Iran,2,DF,Saleh Hardani,1998-12-26,27,Esteghlal,Football Federation Islamic Republic of Iran,18,1
+Iran,3,DF,Ehsan Hajsafi,1990-02-25,36,Sepahan,Football Federation Islamic Republic of Iran,146,7
+Iran,4,DF,Shojae Khalilzadeh,1989-05-14,37,Tractor,Football Federation Islamic Republic of Iran,58,2
+Iran,5,DF,Milad Mohammadi,1993-09-29,32,Persepolis,Football Federation Islamic Republic of Iran,76,1
+Iran,6,MF,Saeid Ezatolahi,1996-10-01,29,Shabab Al Ahli,United Arab Emirates Football Association,83,2
+Iran,7,MF,Alireza Jahanbakhsh,1993-08-11,32,Dender,Royal Belgian Football Association,98,17
+Iran,8,MF,Mohammad Mohebi,1998-12-20,27,Rostov,Russian Football Union,37,14
+Iran,9,FW,Mehdi Taremi,1992-07-18,33,Olympiacos,Hellenic Football Federation,105,60
+Iran,10,FW,Mehdi Ghayedi,1998-12-05,27,Al Nasr,United Arab Emirates Football Association,30,10
+Iran,11,FW,Ali Alipour,1995-11-11,30,Persepolis,Football Federation Islamic Republic of Iran,14,1
+Iran,12,GK,Payam Niazmand,1995-04-06,31,Persepolis,Football Federation Islamic Republic of Iran,15,0
+Iran,13,DF,Hossein Kanaanizadegan,1994-03-23,32,Persepolis,Football Federation Islamic Republic of Iran,65,6
+Iran,14,MF,Saman Ghoddos,1993-09-06,32,Kalba,United Arab Emirates Football Association,68,3
+Iran,15,MF,Rouzbeh Cheshmi,1993-07-24,32,Esteghlal,Football Federation Islamic Republic of Iran,40,3
+Iran,16,MF,Mahdi Torabi,1994-09-10,31,Tractor,Football Federation Islamic Republic of Iran,52,7
+Iran,17,DF,Arya Yousefi,2002-04-22,24,Sepahan,Football Federation Islamic Republic of Iran,14,1
+Iran,18,FW,Amirhossein Hosseinzadeh,2000-10-30,25,Tractor,Football Federation Islamic Republic of Iran,18,5
+Iran,19,DF,Ali Nemati,1996-02-08,30,Foolad,Football Federation Islamic Republic of Iran,18,0
+Iran,20,FW,Shahriyar Moghanlou,1994-12-21,31,Kalba,United Arab Emirates Football Association,21,2
+Iran,21,MF,Mohammad Ghorbani,2001-10-07,24,Al Wahda,United Arab Emirates Football Association,16,0
+Iran,22,GK,Hossein Hosseini,1992-06-30,33,Sepahan,Football Federation Islamic Republic of Iran,13,0
+Iran,23,DF,Ramin Rezaeian,1990-03-21,36,Foolad,Football Federation Islamic Republic of Iran,74,8
+Iran,24,FW,Dennis Eckert,1997-01-09,29,Standard Liège,Royal Belgian Football Association,0,0
+Iran,25,DF,Danial Eiri,2003-10-26,22,Malavan,Football Federation Islamic Republic of Iran,0,0
+Iran,26,MF,Amirmohammad Razzaghinia,2006-04-11,20,Esteghlal,Football Federation Islamic Republic of Iran,4,0
+New Zealand,1,GK,Max Crocombe,1993-08-12,32,Millwall,The Football Association,24,0
+New Zealand,2,DF,Tim Payne,1994-01-10,32,Wellington Phoenix,New Zealand Football,51,3
+New Zealand,3,DF,Francis de Vries,1994-11-28,31,Auckland FC,New Zealand Football,20,1
+New Zealand,4,DF,Tyler Bindon,2005-01-27,21,Sheffield United,The Football Association,25,3
+New Zealand,5,DF,Michael Boxall,1988-08-18,37,Minnesota United FC,United States Soccer Federation,63,1
+New Zealand,6,MF,Joe Bell,1999-04-27,27,Viking,Norwegian Football Federation,32,1
+New Zealand,7,FW,Logan Rogerson,1998-05-28,28,Auckland FC,New Zealand Football,18,2
+New Zealand,8,MF,Marko Stamenić,2002-02-19,24,Swansea City,Football Association of Wales,39,3
+New Zealand,9,FW,Chris Wood,1991-12-07,34,Nottingham Forest,The Football Association,90,45
+New Zealand,10,MF,Sarpreet Singh,1999-02-20,27,Wellington Phoenix,New Zealand Football,28,3
+New Zealand,11,MF,Elijah Just,2000-05-01,26,Motherwell,Scottish Football Association,44,9
+New Zealand,12,GK,Alex Paulsen,2002-07-04,23,Lechia Gdańsk,Polish Football Association,8,0
+New Zealand,13,DF,Liberato Cacace,2000-09-27,25,Wrexham,Football Association of Wales,37,1
+New Zealand,14,MF,Alex Rufer,1996-06-12,29,Wellington Phoenix,New Zealand Football,26,0
+New Zealand,15,DF,Nando Pijnaker,1999-02-25,27,Auckland FC,New Zealand Football,25,0
+New Zealand,16,DF,Finn Surman,2003-09-23,22,Portland Timbers,United States Soccer Federation,19,2
+New Zealand,17,FW,Kosta Barbarouses,1990-02-19,36,Western Sydney Wanderers,Football Australia,76,10
+New Zealand,18,FW,Ben Waine,2001-06-11,25,Port Vale,The Football Association,31,9
+New Zealand,19,MF,Ben Old,2002-08-13,23,Saint-Étienne,French Football Federation,24,2
+New Zealand,20,MF,Callum McCowatt,1999-04-30,27,Silkeborg,Danish Football Association,32,4
+New Zealand,21,FW,Jesse Randall,2002-08-19,23,Auckland FC,New Zealand Football,11,2
+New Zealand,22,GK,Michael Woud,1999-01-16,27,Auckland FC,New Zealand Football,6,0
+New Zealand,23,MF,Ryan Thomas,1994-12-20,31,PEC Zwolle,Royal Dutch Football Association,25,3
+New Zealand,24,DF,Callan Elliot,1999-07-07,26,Auckland FC,New Zealand Football,11,0
+New Zealand,25,MF,Lachlan Bayliss,2002-07-24,23,Newcastle Jets,Football Australia,4,0
+New Zealand,26,DF,Tommy Smith,1990-03-31,36,Braintree Town,The Football Association,56,2
+Cape Verde,1,GK,Vozinha,1986-06-03,40,Chaves,Portuguese Football Federation,90,0
+Cape Verde,2,DF,Stopira,1988-05-20,38,Torreense,Portuguese Football Federation,61,4
+Cape Verde,3,DF,Diney,1995-01-17,31,Al Bataeh,United Arab Emirates Football Association,32,2
+Cape Verde,4,DF,Pico,1992-06-17,33,Shamrock Rovers,Football Association of Ireland,45,0
+Cape Verde,5,DF,Logan Costa,2001-04-01,25,Villarreal,Royal Spanish Football Federation,28,0
+Cape Verde,6,MF,Kevin Pina,1997-01-27,29,Krasnodar,Russian Football Union,31,3
+Cape Verde,7,MF,Jovane Cabral,1998-06-14,27,Estrela Amadora,Portuguese Football Federation,29,3
+Cape Verde,8,MF,João Paulo,1998-05-26,28,FCSB,Romanian Football Federation,41,1
+Cape Verde,9,FW,Gilson Benchimol,2001-12-29,24,Akron Tolyatti,Russian Football Union,21,6
+Cape Verde,10,MF,Jamiro Monteiro,1993-11-23,32,PEC Zwolle,Royal Dutch Football Association,55,5
+Cape Verde,11,MF,Garry Rodrigues,1990-11-27,35,Apollon Limassol,Cyprus Football Association,61,10
+Cape Verde,12,GK,Márcio Rosa,1997-02-23,29,Montana,Bulgarian Football Union,11,0
+Cape Verde,13,DF,Sidny Lopes Cabral,2002-09-18,23,Benfica,Portuguese Football Federation,11,3
+Cape Verde,14,MF,Deroy Duarte,1999-07-04,26,Ludogorets Razgrad,Bulgarian Football Union,33,0
+Cape Verde,15,MF,Laros Duarte,1997-02-28,29,Puskás Akadémia,Hungarian Football Federation,20,1
+Cape Verde,16,MF,Yannick Semedo,1995-12-29,30,Farense,Portuguese Football Federation,11,1
+Cape Verde,17,MF,Willy Semedo,1994-04-27,32,Omonia,Cyprus Football Association,38,3
+Cape Verde,18,MF,Telmo Arcanjo,2001-06-21,24,Vitória de Guimarães,Portuguese Football Federation,16,1
+Cape Verde,19,FW,Dailon Livramento,2001-05-04,25,Casa Pia,Portuguese Football Federation,22,7
+Cape Verde,20,FW,Ryan Mendes,1990-01-08,36,Iğdır,Turkish Football Federation,98,22
+Cape Verde,21,MF,Nuno da Costa,1991-02-10,35,İstanbul Başakşehir,Turkish Football Federation,9,2
+Cape Verde,22,DF,Steven Moreira,1994-08-13,31,Columbus Crew,United States Soccer Federation,20,0
+Cape Verde,23,GK,CJ dos Santos,2000-08-24,25,San Diego FC,United States Soccer Federation,1,0
+Cape Verde,24,DF,Wagner Pina,2002-11-03,23,Trabzonspor,Turkish Football Federation,14,0
+Cape Verde,25,DF,Kelvin Pires,2000-06-05,26,SJK,Football Association of Finland,6,1
+Cape Verde,26,MF,Hélio Varela,2002-05-03,24,Maccabi Tel Aviv,Israel Football Association,21,0
+Saudi Arabia,1,GK,Nawaf Al-Aqidi,2000-05-10,26,Al-Nassr,Saudi Arabian Football Federation,24,0
+Saudi Arabia,2,DF,Ali Majrashi,1999-10-02,26,Al-Ahli,Saudi Arabian Football Federation,21,0
+Saudi Arabia,3,DF,Ali Lajami,1996-04-24,30,Al-Hilal,Saudi Arabian Football Federation,24,1
+Saudi Arabia,4,DF,Abdulelah Al-Amri,1997-01-15,29,Al-Nassr,Saudi Arabian Football Federation,44,1
+Saudi Arabia,5,DF,Hassan Al-Tambakti,1999-02-09,27,Al-Hilal,Saudi Arabian Football Federation,54,1
+Saudi Arabia,6,MF,Nasser Al-Dawsari,1998-12-19,27,Al-Hilal,Saudi Arabian Football Federation,47,1
+Saudi Arabia,7,MF,Musab Al-Juwayr,2003-06-20,22,Al-Qadsiah,Saudi Arabian Football Federation,37,6
+Saudi Arabia,8,FW,Ayman Yahya,2001-05-14,25,Al-Nassr,Saudi Arabian Football Federation,26,0
+Saudi Arabia,9,FW,Firas Al-Buraikan,2000-05-14,26,Al-Ahli,Saudi Arabian Football Federation,72,16
+Saudi Arabia,10,FW,Salem Al-Dawsari,1991-08-19,34,Al-Hilal,Saudi Arabian Football Federation,111,27
+Saudi Arabia,11,FW,Saleh Al-Shehri,1993-11-01,32,Al-Ittihad,Saudi Arabian Football Federation,59,17
+Saudi Arabia,12,DF,Saud Abdulhamid,1999-07-18,26,Lens,French Football Federation,55,1
+Saudi Arabia,13,DF,Nawaf Boushal,1999-09-16,26,Al-Nassr,Saudi Arabian Football Federation,27,0
+Saudi Arabia,14,DF,Hassan Kadesh,1992-09-26,33,Al-Ittihad,Saudi Arabian Football Federation,21,2
+Saudi Arabia,15,MF,Abdullah Al-Khaibari,1996-08-16,29,Al-Nassr,Saudi Arabian Football Federation,42,0
+Saudi Arabia,16,MF,Ziyad Al-Johani,2001-11-11,24,Al-Ahli,Saudi Arabian Football Federation,12,0
+Saudi Arabia,17,FW,Khalid Al-Ghannam,2000-11-08,25,Al-Ettifaq,Saudi Arabian Football Federation,7,0
+Saudi Arabia,18,MF,Alaa Al-Hejji,1995-12-03,30,Neom,Saudi Arabian Football Federation,3,0
+Saudi Arabia,19,FW,Abdullah Al-Hamdan,1999-09-13,26,Al-Nassr,Saudi Arabian Football Federation,52,13
+Saudi Arabia,20,FW,Sultan Mandash,1994-10-17,31,Al-Hilal,Saudi Arabian Football Federation,7,2
+Saudi Arabia,21,GK,Mohammed Al-Owais,1991-10-10,34,Al-Ula,Saudi Arabian Football Federation,65,0
+Saudi Arabia,22,GK,Ahmed Al-Kassar,1991-05-08,35,Al-Qadsiah,Saudi Arabian Football Federation,9,0
+Saudi Arabia,23,MF,Mohamed Kanno,1994-09-22,31,Al-Hilal,Saudi Arabian Football Federation,79,8
+Saudi Arabia,24,DF,Moteb Al-Harbi,2000-02-20,26,Al-Hilal,Saudi Arabian Football Federation,13,0
+Saudi Arabia,25,DF,Jehad Thakri,2001-07-21,24,Al-Qadsiah,Saudi Arabian Football Federation,8,0
+Saudi Arabia,26,DF,Mohammed Abu Al-Shamat,2002-08-11,23,Al-Qadsiah,Saudi Arabian Football Federation,8,0
+Spain,1,GK,David Raya,1995-09-15,30,Arsenal,The Football Association,13,0
+Spain,2,DF,Marc Pubill,2003-06-20,22,Atlético Madrid,Royal Spanish Football Federation,2,0
+Spain,3,DF,Álex Grimaldo,1995-09-20,30,Bayer Leverkusen,German Football Association,14,0
+Spain,4,DF,Eric García,2001-01-09,25,Barcelona,Royal Spanish Football Federation,21,0
+Spain,5,DF,Marcos Llorente,1995-01-30,31,Atlético Madrid,Royal Spanish Football Federation,24,0
+Spain,6,MF,Mikel Merino,1996-06-22,29,Arsenal,The Football Association,43,10
+Spain,7,FW,Ferran Torres,2000-02-29,26,Barcelona,Royal Spanish Football Federation,57,24
+Spain,8,MF,Fabián Ruiz,1996-04-03,30,Paris Saint-Germain,French Football Federation,42,6
+Spain,9,MF,Gavi,2004-08-05,21,Barcelona,Royal Spanish Football Federation,30,5
+Spain,10,FW,Dani Olmo,1998-05-07,28,Barcelona,Royal Spanish Football Federation,50,12
+Spain,11,FW,Yéremy Pino,2002-10-20,23,Crystal Palace,The Football Association,23,4
+Spain,12,DF,Pedro Porro,1999-09-13,26,Tottenham Hotspur,The Football Association,18,0
+Spain,13,GK,Joan Garcia,2001-05-04,25,Barcelona,Royal Spanish Football Federation,2,0
+Spain,14,DF,Aymeric Laporte,1994-05-27,32,Athletic Bilbao,Royal Spanish Football Federation,46,2
+Spain,15,MF,Álex Baena,2001-07-20,24,Atlético Madrid,Royal Spanish Football Federation,17,2
+Spain,16,MF,Rodri,1996-06-22,29,Manchester City,The Football Association,62,4
+Spain,17,FW,Nico Williams,2002-07-12,23,Athletic Bilbao,Royal Spanish Football Federation,30,6
+Spain,18,MF,Martín Zubimendi,1999-02-02,27,Arsenal,The Football Association,26,3
+Spain,19,FW,Lamine Yamal,2007-07-13,18,Barcelona,Royal Spanish Football Federation,25,6
+Spain,20,MF,Pedri,2002-11-25,23,Barcelona,Royal Spanish Football Federation,41,6
+Spain,21,FW,Mikel Oyarzabal,1997-04-21,29,Real Sociedad,Royal Spanish Football Federation,53,25
+Spain,22,DF,Pau Cubarsí,2007-01-22,19,Barcelona,Royal Spanish Football Federation,12,0
+Spain,23,GK,Unai Simón,1997-06-11,29,Athletic Bilbao,Royal Spanish Football Federation,58,0
+Spain,24,DF,Marc Cucurella,1998-07-22,27,Chelsea,The Football Association,24,1
+Spain,25,FW,Víctor Muñoz,2003-07-13,22,Osasuna,Royal Spanish Football Federation,2,1
+Spain,26,FW,Borja Iglesias,1993-01-17,33,Celta Vigo,Royal Spanish Football Federation,8,0
+Uruguay,1,GK,Sergio Rochet,1993-03-23,33,Internacional,Brazilian Football Confederation,35,0
+Uruguay,2,DF,José María Giménez,1995-01-20,31,Atlético Madrid,Royal Spanish Football Federation,99,8
+Uruguay,3,DF,Sebastián Cáceres,1999-08-18,26,América,Mexican Football Federation,24,0
+Uruguay,4,DF,Ronald Araújo,1999-03-07,27,Barcelona,Royal Spanish Football Federation,27,1
+Uruguay,5,MF,Manuel Ugarte,2001-04-11,25,Manchester United,The Football Association,36,1
+Uruguay,6,MF,Rodrigo Bentancur,1997-06-25,28,Tottenham Hotspur,The Football Association,74,3
+Uruguay,7,MF,Nicolás de la Cruz,1997-06-01,29,Flamengo,Brazilian Football Confederation,34,5
+Uruguay,8,MF,Federico Valverde,1998-07-22,27,Real Madrid,Royal Spanish Football Federation,73,9
+Uruguay,9,FW,Darwin Núñez,1999-06-24,26,Al-Hilal,Saudi Arabian Football Federation,38,13
+Uruguay,10,MF,Giorgian de Arrascaeta,1994-06-01,32,Flamengo,Brazilian Football Confederation,60,13
+Uruguay,11,FW,Facundo Pellistri,2001-12-20,24,Panathinaikos,Hellenic Football Federation,39,2
+Uruguay,12,GK,Santiago Mele,1997-09-06,28,Monterrey,Mexican Football Federation,8,0
+Uruguay,13,DF,Guillermo Varela,1993-03-24,33,Flamengo,Brazilian Football Confederation,28,0
+Uruguay,14,MF,Agustín Canobbio,1998-10-01,27,Fluminense,Brazilian Football Confederation,15,1
+Uruguay,15,MF,Emiliano Martínez,1999-08-17,26,Palmeiras,Brazilian Football Confederation,10,0
+Uruguay,16,DF,Mathías Olivera,1997-10-31,28,Napoli,Italian Football Federation,35,2
+Uruguay,17,DF,Matías Viña,1997-11-09,28,River Plate,Argentine Football Association,43,1
+Uruguay,18,FW,Brian Rodríguez,2000-05-20,26,América,Mexican Football Federation,32,4
+Uruguay,19,FW,Rodrigo Aguirre,1994-10-01,31,Tigres UANL,Mexican Football Federation,10,3
+Uruguay,20,MF,Maximiliano Araújo,2000-02-15,26,Sporting CP,Portuguese Football Federation,28,3
+Uruguay,21,FW,Federico Viñas,1998-06-30,27,Oviedo,Royal Spanish Football Federation,11,2
+Uruguay,22,MF,Joaquín Piquerez,1998-08-24,27,Palmeiras,Brazilian Football Confederation,19,0
+Uruguay,23,GK,Fernando Muslera,1986-06-16,39,Estudiantes,Argentine Football Association,134,0
+Uruguay,24,DF,Santiago Bueno,1998-11-09,27,Wolverhampton Wanderers,The Football Association,8,0
+Uruguay,25,MF,Juan Manuel Sanabria,2000-03-29,26,Real Salt Lake,United States Soccer Federation,5,1
+Uruguay,26,MF,Rodrigo Zalazar,1999-08-12,26,Braga,Portuguese Football Federation,8,2
+France,1,GK,Brice Samba,1994-04-25,32,Rennes,French Football Federation,4,0
+France,2,DF,Malo Gusto,2003-05-19,23,Chelsea,The Football Association,11,0
+France,3,DF,Lucas Digne,1993-07-20,32,Aston Villa,The Football Association,58,0
+France,4,DF,Dayot Upamecano,1998-10-27,27,Bayern Munich,German Football Association,38,2
+France,5,DF,Jules Koundé,1998-11-12,27,Barcelona,Royal Spanish Football Federation,48,0
+France,6,MF,Manu Koné,2001-05-17,25,Roma,Italian Football Federation,14,0
+France,7,FW,Ousmane Dembélé,1997-05-15,29,Paris Saint-Germain,French Football Federation,59,7
+France,8,MF,Aurélien Tchouaméni,2000-01-27,26,Real Madrid,Royal Spanish Football Federation,46,3
+France,9,FW,Marcus Thuram,1997-08-06,28,Inter Milan,Italian Football Federation,34,3
+France,10,FW,Kylian Mbappé,1998-12-20,27,Real Madrid,Royal Spanish Football Federation,98,56
+France,11,FW,Michael Olise,2001-12-12,24,Bayern Munich,German Football Association,17,7
+France,12,FW,Bradley Barcola,2002-09-02,23,Paris Saint-Germain,French Football Federation,20,3
+France,13,MF,N'Golo Kanté,1991-03-29,35,Fenerbahçe,Turkish Football Federation,69,2
+France,14,MF,Adrien Rabiot,1995-04-03,31,Milan,Italian Football Federation,59,7
+France,15,DF,Ibrahima Konaté,1999-05-25,27,Liverpool,The Football Association,28,0
+France,16,GK,Mike Maignan,1995-07-03,30,Milan,Italian Football Federation,40,0
+France,17,DF,William Saliba,2001-03-24,25,Arsenal,The Football Association,32,0
+France,18,MF,Warren Zaïre-Emery,2006-03-08,20,Paris Saint-Germain,French Football Federation,11,1
+France,19,DF,Théo Hernandez,1997-10-06,28,Al-Hilal,Saudi Arabian Football Federation,44,2
+France,20,FW,Désiré Doué,2005-06-03,21,Paris Saint-Germain,French Football Federation,7,2
+France,21,DF,Lucas Hernandez,1996-02-14,30,Paris Saint-Germain,French Football Federation,42,0
+France,22,FW,Jean-Philippe Mateta,1997-06-28,28,Crystal Palace,The Football Association,4,2
+France,23,GK,Robin Risser,2004-12-02,21,Lens,French Football Federation,0,0
+France,24,MF,Rayan Cherki,2003-08-17,22,Manchester City,The Football Association,7,2
+France,25,MF,Maghnes Akliouche,2002-02-25,24,Monaco,French Football Federation,9,1
+France,26,DF,Maxence Lacroix,2000-04-06,26,Crystal Palace,The Football Association,4,0
+Iraq,1,GK,Fahad Talib,1994-10-21,31,Al-Talaba,Iraq Football Association,21,0
+Iraq,2,DF,Rebin Sulaka,1992-04-12,34,Port,Football Association of Thailand,56,1
+Iraq,3,DF,Hussein Ali,2002-03-01,24,Pogoń Szczecin,Polish Football Association,27,1
+Iraq,4,DF,Zaid Tahseen,2001-01-29,25,Pakhtakor,Uzbekistan Football Association,28,1
+Iraq,5,DF,Akam Hashim,1998-08-16,27,Al-Zawraa,Iraq Football Association,14,1
+Iraq,6,DF,Munaf Younis,1996-11-16,29,Al-Shorta,Iraq Football Association,34,1
+Iraq,7,MF,Youssef Amyn,2003-08-21,22,AEK Larnaca,Cyprus Football Association,27,2
+Iraq,8,MF,Ibrahim Bayesh,2000-05-01,26,Al Dhafra,United Arab Emirates Football Association,76,8
+Iraq,9,FW,Ali Al-Hamadi,2002-03-01,24,Luton Town,The Football Association,20,5
+Iraq,10,FW,Mohanad Ali,2000-06-20,25,Dibba,United Arab Emirates Football Association,72,27
+Iraq,11,FW,Ahmed Qasem,2003-07-12,22,Nashville SC,United States Soccer Federation,3,0
+Iraq,12,GK,Jalal Hassan,1991-05-18,35,Al-Zawraa,Iraq Football Association,102,0
+Iraq,13,FW,Ali Yousif,1996-01-19,30,Al-Talaba,Iraq Football Association,7,1
+Iraq,14,MF,Zidane Iqbal,2003-04-27,23,Utrecht,Royal Dutch Football Association,25,2
+Iraq,15,DF,Ahmed Maknzi,2001-09-24,24,Al-Karma,Iraq Football Association,7,0
+Iraq,16,MF,Amir Al-Ammari,1997-07-27,28,Cracovia,Polish Football Association,51,3
+Iraq,17,FW,Ali Jasim,2004-01-20,22,Al-Najma,Saudi Arabian Football Federation,36,2
+Iraq,18,FW,Aymen Hussein,1996-03-22,30,Al-Karma,Iraq Football Association,95,33
+Iraq,19,MF,Kevin Yakob,2000-10-10,25,AGF,Danish Football Association,9,0
+Iraq,20,MF,Aimar Sher,2002-12-20,23,Sarpsborg 08,Norwegian Football Federation,7,0
+Iraq,21,FW,Marko Farji,2004-03-16,22,Venezia,Italian Football Federation,12,0
+Iraq,22,GK,Ahmed Basil,1996-08-19,29,Al-Shorta,Iraq Football Association,16,0
+Iraq,23,DF,Merchas Doski,1999-12-07,26,Viktoria Plzeň,Football Association of the Czech Republic,31,1
+Iraq,24,MF,Zaid Ismail,2002-01-03,24,Al-Talaba,Iraq Football Association,6,0
+Iraq,25,DF,Mustafa Saadoon,2001-05-25,25,Al-Shorta,Iraq Football Association,17,0
+Iraq,26,DF,Frans Putros,1993-07-14,32,Persib,Football Association of Indonesia,28,0
+Norway,1,GK,Ørjan Nyland,1990-09-10,35,Sevilla,Royal Spanish Football Federation,71,0
+Norway,2,MF,Morten Thorsby,1996-05-05,30,Cremonese,Italian Football Federation,31,0
+Norway,3,DF,Kristoffer Ajer,1998-04-17,28,Brentford,The Football Association,52,2
+Norway,4,DF,Leo Østigård,1999-11-28,26,Genoa,Italian Football Federation,38,1
+Norway,5,DF,David Møller Wolfe,2002-04-23,24,Wolverhampton Wanderers,The Football Association,22,1
+Norway,6,MF,Patrick Berg,1997-11-24,28,Bodø/Glimt,Norwegian Football Federation,43,0
+Norway,7,FW,Alexander Sørloth,1995-12-05,30,Atlético Madrid,Royal Spanish Football Federation,72,26
+Norway,8,MF,Sander Berge,1998-02-14,28,Fulham,The Football Association,66,1
+Norway,9,FW,Erling Haaland,2000-07-21,25,Manchester City,The Football Association,50,55
+Norway,10,MF,Martin Ødegaard,1998-12-17,27,Arsenal,The Football Association,68,5
+Norway,11,FW,Jørgen Strand Larsen,2000-02-06,26,Crystal Palace,The Football Association,28,6
+Norway,12,GK,Sander Tangvik,2002-11-29,23,Hamburger SV,German Football Association,0,0
+Norway,13,GK,Egil Selvik,1997-07-30,28,Watford,The Football Association,7,0
+Norway,14,MF,Fredrik Aursnes,1995-12-10,30,Benfica,Portuguese Football Federation,22,1
+Norway,15,DF,Fredrik André Bjørkan,1998-08-21,27,Bodø/Glimt,Norwegian Football Federation,21,1
+Norway,16,DF,Marcus Holmgren Pedersen,2000-07-16,25,Torino,Italian Football Federation,32,0
+Norway,17,DF,Torbjørn Heggem,1999-01-12,27,Bologna,Italian Football Federation,15,0
+Norway,18,MF,Kristian Thorstvedt,1999-03-13,27,Sassuolo,Italian Football Federation,37,4
+Norway,19,MF,Thelo Aasgaard,2002-05-02,24,Rangers,Scottish Football Association,8,5
+Norway,20,MF,Antonio Nusa,2005-04-17,21,RB Leipzig,German Football Association,24,8
+Norway,21,MF,Andreas Schjelderup,2004-06-01,22,Benfica,Portuguese Football Federation,12,1
+Norway,22,MF,Oscar Bobb,2003-07-12,22,Fulham,The Football Association,20,2
+Norway,23,MF,Jens Petter Hauge,1999-10-12,26,Bodø/Glimt,Norwegian Football Federation,15,1
+Norway,24,DF,Sondre Langås,2001-02-02,25,Derby County,The Football Association,3,0
+Norway,25,DF,Henrik Falchener,2003-05-08,23,Viking,Norwegian Football Federation,1,0
+Norway,26,DF,Julian Ryerson,1997-11-17,28,Borussia Dortmund,German Football Association,43,1
+Senegal,1,GK,Yehvann Diouf,1999-11-16,26,Nice,French Football Federation,2,0
+Senegal,2,DF,Mamadou Sarr,2005-08-29,20,Chelsea,The Football Association,8,0
+Senegal,3,DF,Kalidou Koulibaly,1991-06-20,34,Al-Hilal,Saudi Arabian Football Federation,103,2
+Senegal,4,DF,Abdoulaye Seck,1992-06-04,34,Maccabi Haifa,Israel Football Association,22,4
+Senegal,5,MF,Idrissa Gueye,1989-09-26,36,Everton,The Football Association,131,7
+Senegal,6,MF,Pathé Ciss,1994-03-16,32,Rayo Vallecano,Royal Spanish Football Federation,30,0
+Senegal,7,FW,Assane Diao,2005-09-07,20,Como,Italian Football Federation,5,0
+Senegal,8,MF,Lamine Camara,2004-01-01,22,Monaco,French Football Federation,33,7
+Senegal,9,FW,Bamba Dieng,2000-03-23,26,Lorient,French Football Federation,23,2
+Senegal,10,FW,Sadio Mané,1992-04-10,34,Al-Nassr,Saudi Arabian Football Federation,128,55
+Senegal,11,FW,Nicolas Jackson,2001-06-20,24,Bayern Munich,German Football Association,33,8
+Senegal,12,FW,Cherif Ndiaye,1996-01-23,30,Samsunspor,Turkish Football Federation,19,4
+Senegal,13,FW,Iliman Ndiaye,2000-03-06,26,Everton,The Football Association,40,4
+Senegal,14,DF,Ismail Jakobs,1999-08-17,26,Galatasaray,Turkish Football Federation,30,0
+Senegal,15,DF,Krépin Diatta,1999-02-25,27,Monaco,French Football Federation,61,2
+Senegal,16,GK,Édouard Mendy,1992-03-01,34,Al-Ahli,Saudi Arabian Football Federation,57,0
+Senegal,17,MF,Pape Matar Sarr,2002-09-14,23,Tottenham Hotspur,The Football Association,40,4
+Senegal,18,FW,Ismaïla Sarr,1998-02-25,28,Crystal Palace,The Football Association,83,19
+Senegal,19,DF,Moussa Niakhaté,1996-03-08,30,Lyon,French Football Federation,31,0
+Senegal,20,FW,Ibrahim Mbaye,2008-01-24,18,Paris Saint-Germain,French Football Federation,11,3
+Senegal,21,MF,Habib Diarra,2004-01-03,22,Sunderland,The Football Association,21,4
+Senegal,22,MF,Bara Sapoko Ndiaye,2007-12-31,18,Bayern Munich,German Football Association,1,0
+Senegal,23,GK,Mory Diaw,1993-06-22,32,Le Havre,French Football Federation,5,0
+Senegal,24,DF,Antoine Mendy,2004-05-27,22,Nice,French Football Federation,7,0
+Senegal,25,DF,El Hadji Malick Diouf,2004-12-29,21,West Ham United,The Football Association,20,1
+Senegal,26,MF,Pape Gueye,1999-01-24,27,Villarreal,Royal Spanish Football Federation,41,5
+Algeria,1,GK,Melvin Mastil,2000-02-19,26,Stade Nyonnais,Swiss Football Association,3,0
+Algeria,2,DF,Aïssa Mandi,1991-10-22,34,Lille,French Football Federation,120,9
+Algeria,3,DF,Achref Abada,1999-06-15,26,USM Alger,Algerian Football Federation,9,1
+Algeria,4,DF,Mohamed Amine Tougai,2000-01-22,26,Espérance de Tunis,Tunisian Football Federation,31,2
+Algeria,5,DF,Zineddine Belaïd,1999-03-20,27,JS Kabylie,Algerian Football Federation,13,1
+Algeria,6,MF,Ramiz Zerrouki,1998-05-26,28,Twente,Royal Dutch Football Association,54,3
+Algeria,7,FW,Riyad Mahrez,1991-02-21,35,Al-Ahli,Saudi Arabian Football Federation,117,38
+Algeria,8,MF,Houssem Aouar,1998-06-30,27,Al-Ittihad,Saudi Arabian Football Federation,23,6
+Algeria,9,FW,Amine Gouiri,2000-02-16,26,Marseille,French Football Federation,24,12
+Algeria,10,MF,Farès Chaïbi,2002-11-28,23,Eintracht Frankfurt,German Football Association,32,3
+Algeria,11,FW,Anis Hadj Moussa,2002-02-11,24,Feyenoord,Royal Dutch Football Association,16,3
+Algeria,12,FW,Nadhir Benbouali,2000-04-17,26,Győri ETO,Hungarian Football Federation,5,1
+Algeria,13,DF,Jaouen Hadjam,2003-03-26,23,Young Boys,Swiss Football Association,19,3
+Algeria,14,MF,Hicham Boudaoui,1999-09-23,26,Nice,French Football Federation,35,0
+Algeria,15,DF,Rayan Aït-Nouri,2001-06-06,25,Manchester City,The Football Association,31,0
+Algeria,16,GK,Oussama Benbot,1994-10-11,31,USM Alger,Algerian Football Federation,4,0
+Algeria,17,DF,Rafik Belghali,2002-06-07,24,Hellas Verona,Italian Football Federation,14,1
+Algeria,18,FW,Mohamed Amoura,2000-05-09,26,VfL Wolfsburg,German Football Association,48,19
+Algeria,19,MF,Nabil Bentaleb,1994-11-24,31,Lille,French Football Federation,62,6
+Algeria,20,FW,Adil Boulbina,2003-05-02,23,Al-Duhail,Qatar Football Association,11,4
+Algeria,21,DF,Ramy Bensebaini,1995-04-16,31,Borussia Dortmund,German Football Association,82,9
+Algeria,22,MF,Ibrahim Maza,2005-11-24,20,Bayer Leverkusen,German Football Association,18,2
+Algeria,23,GK,Luca Zidane,1998-05-13,28,Granada,Royal Spanish Football Federation,7,0
+Algeria,24,MF,Yacine Titraoui,2003-07-26,22,Charleroi,Royal Belgian Football Association,5,0
+Algeria,25,FW,Farès Ghedjemis,2002-09-06,23,Frosinone,Italian Football Federation,1,1
+Algeria,26,DF,Samir Chergui,1999-02-06,27,Paris FC,French Football Federation,6,0
+Argentina,1,GK,Juan Musso,1994-05-06,32,Atlético Madrid,Royal Spanish Football Federation,4,0
+Argentina,2,DF,Marcos Senesi,1997-05-10,29,Bournemouth,The Football Association,3,0
+Argentina,3,DF,Nicolás Tagliafico,1992-08-31,33,Lyon,French Football Federation,76,1
+Argentina,4,DF,Gonzalo Montiel,1997-01-01,29,River Plate,Argentine Football Association,39,2
+Argentina,5,MF,Leandro Paredes,1994-06-29,31,Boca Juniors,Argentine Football Association,77,5
+Argentina,6,DF,Lisandro Martínez,1998-01-18,28,Manchester United,The Football Association,28,1
+Argentina,7,MF,Rodrigo De Paul,1994-05-24,32,Inter Miami CF,United States Soccer Federation,87,2
+Argentina,8,MF,Valentín Barco,2004-07-23,21,Strasbourg,French Football Federation,4,2
+Argentina,9,FW,Julián Alvarez,2000-01-31,26,Atlético Madrid,Royal Spanish Football Federation,51,14
+Argentina,10,FW,Lionel Messi,1987-06-24,38,Inter Miami CF,United States Soccer Federation,199,117
+Argentina,11,MF,Giovani Lo Celso,1996-04-09,30,Real Betis,Royal Spanish Football Federation,67,4
+Argentina,12,GK,Gerónimo Rulli,1992-05-20,34,Marseille,French Football Federation,8,0
+Argentina,13,DF,Cristian Romero,1998-04-27,28,Tottenham Hotspur,The Football Association,51,3
+Argentina,14,MF,Exequiel Palacios,1998-10-05,27,Bayer Leverkusen,German Football Association,40,0
+Argentina,15,MF,Nicolás González,1998-04-06,28,Atlético Madrid,Royal Spanish Football Federation,51,6
+Argentina,16,FW,Thiago Almada,2001-04-26,25,Atlético Madrid,Royal Spanish Football Federation,16,5
+Argentina,17,FW,Giuliano Simeone,2002-12-18,23,Atlético Madrid,Royal Spanish Football Federation,13,2
+Argentina,18,FW,Nico Paz,2004-09-08,21,Como,Italian Football Federation,9,1
+Argentina,19,DF,Nicolás Otamendi,1988-02-12,38,Benfica,Portuguese Football Federation,132,8
+Argentina,20,MF,Alexis Mac Allister,1998-12-24,27,Liverpool,The Football Association,46,6
+Argentina,21,FW,José Manuel López,2000-12-06,25,Palmeiras,Brazilian Football Confederation,5,0
+Argentina,22,FW,Lautaro Martínez,1997-08-22,28,Inter Milan,Italian Football Federation,77,37
+Argentina,23,GK,Emiliano Martínez,1992-09-02,33,Aston Villa,The Football Association,59,0
+Argentina,24,MF,Enzo Fernández,2001-01-17,25,Chelsea,The Football Association,42,6
+Argentina,25,DF,Facundo Medina,1999-05-28,27,Marseille,French Football Federation,9,0
+Argentina,26,DF,Nahuel Molina,1998-04-06,28,Atlético Madrid,Royal Spanish Football Federation,58,1
+Austria,1,GK,Alexander Schlager,1996-02-01,30,Red Bull Salzburg,Austrian Football Association,26,0
+Austria,2,DF,David Affengruber,2001-03-19,25,Elche,Royal Spanish Football Federation,1,0
+Austria,3,DF,Kevin Danso,1998-09-19,27,Tottenham Hotspur,The Football Association,32,0
+Austria,4,MF,Xaver Schlager,1997-09-28,28,RB Leipzig,German Football Association,51,4
+Austria,5,DF,Stefan Posch,1997-05-14,29,Mainz 05,German Football Association,52,5
+Austria,6,MF,Nicolas Seiwald,2001-05-04,25,RB Leipzig,German Football Association,47,1
+Austria,7,FW,Marko Arnautović,1989-04-19,37,Red Star Belgrade,Football Association of Serbia,133,47
+Austria,8,DF,David Alaba,1992-06-24,33,Real Madrid,Royal Spanish Football Federation,113,15
+Austria,9,MF,Marcel Sabitzer,1994-03-17,32,Borussia Dortmund,German Football Association,98,26
+Austria,10,MF,Florian Grillitsch,1995-08-07,30,Braga,Portuguese Football Federation,58,1
+Austria,11,FW,Michael Gregoritsch,1994-04-18,32,FC Augsburg,German Football Association,75,24
+Austria,12,GK,Florian Wiegele,2001-03-21,25,Viktoria Plzeň,Football Association of the Czech Republic,1,0
+Austria,13,GK,Patrick Pentz,1997-01-02,29,Brøndby,Danish Football Association,18,0
+Austria,14,FW,Saša Kalajdžić,1997-07-07,28,LASK,Austrian Football Association,22,4
+Austria,15,DF,Philipp Lienhart,1996-07-11,29,SC Freiburg,German Football Association,41,3
+Austria,16,DF,Phillipp Mwene,1994-01-29,32,Mainz 05,German Football Association,30,0
+Austria,17,MF,Carney Chukwuemeka,2003-10-20,22,Borussia Dortmund,German Football Association,3,1
+Austria,18,MF,Romano Schmid,2000-01-27,26,Werder Bremen,German Football Association,34,3
+Austria,19,MF,Dejan Ljubičić,1997-10-08,28,Schalke 04,German Football Association,9,1
+Austria,20,MF,Konrad Laimer,1997-05-27,29,Bayern Munich,German Football Association,57,7
+Austria,21,FW,Patrick Wimmer,2001-05-30,25,VfL Wolfsburg,German Football Association,30,1
+Austria,22,MF,Alexander Prass,2001-05-26,25,TSG Hoffenheim,German Football Association,19,0
+Austria,23,DF,Marco Friedl,1998-03-16,28,Werder Bremen,German Football Association,11,0
+Austria,24,MF,Paul Wanner,2005-12-23,20,PSV Eindhoven,Royal Dutch Football Association,3,0
+Austria,25,DF,Michael Svoboda,1998-10-15,27,Venezia,Italian Football Federation,4,0
+Austria,26,MF,Alessandro Schöpf,1994-02-07,32,Wolfsberger AC,Austrian Football Association,35,6
+Jordan,1,GK,Yazeed Abulaila,1993-01-08,33,Al-Hussein,Jordan Football Association,76,0
+Jordan,2,DF,Mohammad Abu Hashish,1995-05-09,31,Al-Karma,Iraq Football Association,56,1
+Jordan,3,DF,Abdallah Nasib,1994-02-25,32,Al-Zawraa,Iraq Football Association,65,3
+Jordan,4,DF,Husam Abu Dahab,2000-05-13,26,Al-Faisaly,Jordan Football Association,18,0
+Jordan,5,DF,Yazan Al-Arab,1996-01-31,30,FC Seoul,Korea Football Association,80,3
+Jordan,6,MF,Amer Jamous,2002-07-03,23,Al-Zawraa,Iraq Football Association,19,1
+Jordan,7,FW,Mohammad Abu Zrayq,1997-12-30,28,Raja Casablanca,Royal Moroccan Football Federation,41,5
+Jordan,8,MF,Noor Al-Rawabdeh,1997-02-24,29,Selangor,Football Association of Malaysia,68,3
+Jordan,9,FW,Ali Olwan,2000-03-26,26,Al-Sailiya,Qatar Football Association,66,29
+Jordan,10,FW,Musa Al-Taamari,1997-06-10,29,Rennes,French Football Federation,92,24
+Jordan,11,FW,Odeh Al-Fakhouri,2005-11-22,20,Pyramids,Egyptian Football Association,10,1
+Jordan,12,GK,Nour Bani Attiah,1993-01-25,33,Al-Faisaly,Jordan Football Association,5,0
+Jordan,13,FW,Mahmoud Al-Mardi,1993-10-06,32,Al-Hussein,Jordan Football Association,89,9
+Jordan,14,MF,Rajaei Ayed,1993-07-25,32,Al-Hussein,Jordan Football Association,72,0
+Jordan,15,MF,Ibrahim Sadeh,2000-04-27,26,Al-Karma,Iraq Football Association,57,3
+Jordan,16,DF,Mo Abualnadi,2001-02-08,25,Selangor,Football Association of Malaysia,18,0
+Jordan,17,DF,Salim Obaid,1992-01-17,34,Al-Hussein,Jordan Football Association,11,0
+Jordan,18,MF,Mohammad Taha,2005-07-13,20,Al-Hussein,Jordan Football Association,2,0
+Jordan,19,DF,Saed Al-Rosan,1997-02-01,29,Al-Hussein,Jordan Football Association,21,2
+Jordan,20,MF,Mohannad Abu Taha,2003-02-02,23,Al-Quwa Al-Jawiya,Iraq Football Association,29,1
+Jordan,21,MF,Nizar Al-Rashdan,1999-03-23,27,Qatar SC,Qatar Football Association,47,4
+Jordan,22,GK,Abdallah Al-Fakhouri,2000-01-22,26,Al-Wehdat,Jordan Football Association,11,0
+Jordan,23,DF,Ihsan Haddad,1994-02-05,32,Al-Hussein,Jordan Football Association,92,2
+Jordan,24,FW,Ali Azaizeh,2004-04-13,22,Al-Shabab,Saudi Arabian Football Federation,4,0
+Jordan,25,MF,Mohammad Al-Dawoud,1992-04-12,34,Al-Wehdat,Jordan Football Association,13,1
+Jordan,26,DF,Anas Badawi,1997-09-13,28,Al-Faisaly,Jordan Football Association,1,0
+Colombia,1,GK,David Ospina,1988-08-31,37,Atlético Nacional,Colombian Football Federation,130,0
+Colombia,2,DF,Daniel Muñoz,1996-05-26,30,Crystal Palace,The Football Association,46,3
+Colombia,3,DF,Jhon Lucumí,1998-06-26,27,Bologna,Italian Football Federation,37,1
+Colombia,4,DF,Santiago Arias,1992-01-13,34,Independiente,Argentine Football Association,68,0
+Colombia,5,MF,Kevin Castaño,2000-09-29,25,River Plate,Argentine Football Association,25,0
+Colombia,6,MF,Richard Ríos,2000-06-02,26,Benfica,Portuguese Football Federation,32,2
+Colombia,7,FW,Luis Díaz,1997-01-13,29,Bayern Munich,German Football Association,74,22
+Colombia,8,MF,Jorge Carrascal,1998-05-25,28,Flamengo,Brazilian Football Confederation,24,2
+Colombia,9,FW,Jhon Córdoba,1993-05-11,33,Krasnodar,Russian Football Union,21,6
+Colombia,10,MF,James Rodríguez,1991-07-12,34,Minnesota United FC,United States Soccer Federation,126,31
+Colombia,11,MF,Jhon Arias,1997-09-21,28,Palmeiras,Brazilian Football Confederation,38,6
+Colombia,12,GK,Camilo Vargas,1989-03-09,37,Atlas,Mexican Football Federation,42,0
+Colombia,13,DF,Yerry Mina,1994-09-23,31,Cagliari,Italian Football Federation,54,8
+Colombia,14,DF,Gustavo Puerta,2003-07-23,22,Racing Santander,Royal Spanish Football Federation,6,1
+Colombia,15,MF,Juan Portilla,1998-09-12,27,Athletico Paranaense,Brazilian Football Confederation,10,0
+Colombia,16,MF,Jefferson Lerma,1994-10-25,31,Crystal Palace,The Football Association,65,5
+Colombia,17,DF,Johan Mojica,1992-08-21,33,Mallorca,Royal Spanish Football Federation,45,1
+Colombia,18,DF,Willer Ditta,1998-01-23,28,Cruz Azul,Mexican Football Federation,5,0
+Colombia,19,FW,Cucho Hernández,1999-04-20,27,Real Betis,Royal Spanish Football Federation,9,2
+Colombia,20,MF,Juan Fernando Quintero,1993-01-18,33,River Plate,Argentine Football Association,49,6
+Colombia,21,FW,Jaminton Campaz,2000-05-24,26,Rosario Central,Argentine Football Association,10,1
+Colombia,22,DF,Deiver Machado,1993-09-02,32,Nantes,French Football Federation,15,0
+Colombia,23,DF,Davinson Sánchez,1996-06-12,29,Galatasaray,Turkish Football Federation,79,4
+Colombia,24,GK,Álvaro Montero,1995-03-29,31,Vélez Sarsfield,Argentine Football Association,12,0
+Colombia,25,FW,Luis Suárez,1997-12-02,28,Sporting CP,Portuguese Football Federation,12,5
+Colombia,26,FW,Andrés Gómez,2002-09-12,23,Vasco da Gama,Brazilian Football Confederation,8,2
+DR Congo,1,GK,Lionel Mpasi,1994-08-01,31,Le Havre,French Football Federation,29,0
+DR Congo,2,DF,Aaron Wan-Bissaka,1997-11-26,28,West Ham United,The Football Association,12,0
+DR Congo,3,DF,Steve Kapuadi,1998-04-30,28,Widzew Łódź,Polish Football Association,4,0
+DR Congo,4,DF,Axel Tuanzebe,1997-11-14,28,Burnley,The Football Association,14,1
+DR Congo,5,DF,Dylan Batubinsika,1996-02-15,30,AEL,Hellenic Football Federation,14,1
+DR Congo,6,MF,Ngal'ayel Mukau,2004-11-03,21,Lille,French Football Federation,14,0
+DR Congo,7,MF,Nathanaël Mbuku,2002-03-16,24,Montpellier,French Football Federation,19,2
+DR Congo,8,MF,Samuel Moutoussamy,1996-08-12,29,Atromitos,Hellenic Football Federation,58,0
+DR Congo,9,FW,Brian Cipenga,1998-03-11,28,Castellón,Royal Spanish Football Federation,8,0
+DR Congo,10,MF,Théo Bongonda,1995-11-20,30,Spartak Moscow,Russian Football Union,38,7
+DR Congo,11,FW,Gaël Kakuta,1991-06-21,34,AEL,Hellenic Football Federation,31,5
+DR Congo,12,DF,Joris Kayembe,1994-08-08,31,Genk,Royal Belgian Football Association,26,1
+DR Congo,13,FW,Meschak Elia,1997-08-06,28,Alanyaspor,Turkish Football Federation,69,12
+DR Congo,14,MF,Noah Sadiki,2004-12-17,21,Sunderland,The Football Association,20,0
+DR Congo,15,MF,Aaron Tshibola,1995-01-02,31,Kilmarnock,Scottish Football Association,17,1
+DR Congo,16,GK,Timothy Fayulu,1999-07-24,26,Noah,Football Federation of Armenia,3,0
+DR Congo,17,FW,Cédric Bakambu,1991-04-11,35,Real Betis,Royal Spanish Football Federation,70,21
+DR Congo,18,MF,Charles Pickel,1997-05-15,29,Espanyol,Royal Spanish Football Federation,34,1
+DR Congo,19,FW,Fiston Mayele,1994-06-24,31,Pyramids,Egyptian Football Association,37,6
+DR Congo,20,FW,Yoane Wissa,1996-09-03,29,Newcastle United,The Football Association,38,9
+DR Congo,21,GK,Matthieu Epolo,2005-01-15,21,Standard Liège,Royal Belgian Football Association,1,0
+DR Congo,22,DF,Chancel Mbemba,1994-08-08,31,Lille,French Football Federation,109,7
+DR Congo,23,FW,Simon Banza,1996-08-13,29,Al Jazira,United Arab Emirates Football Association,15,2
+DR Congo,24,DF,Gédéon Kalulu,1997-08-29,28,Aris Limassol,Cyprus Football Association,28,0
+DR Congo,25,MF,Edo Kayembe,1998-06-03,28,Watford,The Football Association,43,2
+DR Congo,26,DF,Arthur Masuaku,1993-11-07,32,Lens,French Football Federation,45,4
+Portugal,1,GK,Diogo Costa,1999-09-19,26,Porto,Portuguese Football Federation,43,0
+Portugal,2,DF,Nélson Semedo,1993-11-16,32,Fenerbahçe,Turkish Football Federation,50,0
+Portugal,3,DF,Rúben Dias,1997-05-14,29,Manchester City,The Football Association,76,3
+Portugal,4,DF,Tomás Araújo,2002-05-16,24,Benfica,Portuguese Football Federation,5,0
+Portugal,5,DF,Diogo Dalot,1999-03-18,27,Manchester United,The Football Association,35,3
+Portugal,6,MF,Matheus Nunes,1998-08-27,27,Manchester City,The Football Association,20,2
+Portugal,7,FW,Cristiano Ronaldo,1985-02-05,41,Al-Nassr,Saudi Arabian Football Federation,228,143
+Portugal,8,MF,Bruno Fernandes,1994-09-08,31,Manchester United,The Football Association,89,29
+Portugal,9,FW,Gonçalo Ramos,2001-06-20,24,Paris Saint-Germain,French Football Federation,25,10
+Portugal,10,MF,Bernardo Silva,1994-08-10,31,Manchester City,The Football Association,109,14
+Portugal,11,FW,João Félix,1999-11-10,26,Al-Nassr,Saudi Arabian Football Federation,54,12
+Portugal,12,GK,José Sá,1993-01-17,33,Wolverhampton Wanderers,The Football Association,5,0
+Portugal,13,DF,Renato Veiga,2003-07-29,22,Villarreal,Royal Spanish Football Federation,13,1
+Portugal,14,DF,Gonçalo Inácio,2001-08-25,24,Sporting CP,Portuguese Football Federation,22,2
+Portugal,15,MF,João Neves,2004-09-27,21,Paris Saint-Germain,French Football Federation,22,3
+Portugal,16,FW,Francisco Trincão,1999-12-29,26,Sporting CP,Portuguese Football Federation,18,3
+Portugal,17,FW,Rafael Leão,1999-06-10,27,Milan,Italian Football Federation,44,5
+Portugal,18,FW,Pedro Neto,2000-03-09,26,Chelsea,The Football Association,25,3
+Portugal,19,FW,Gonçalo Guedes,1996-11-29,29,Real Sociedad,Royal Spanish Football Federation,34,8
+Portugal,20,DF,João Cancelo,1994-05-27,32,Barcelona,Royal Spanish Football Federation,68,12
+Portugal,21,MF,Rúben Neves,1997-03-13,29,Al-Hilal,Saudi Arabian Football Federation,67,1
+Portugal,22,GK,Rui Silva,1994-02-07,32,Sporting CP,Portuguese Football Federation,3,0
+Portugal,23,MF,Vitinha,2000-02-13,26,Paris Saint-Germain,French Football Federation,38,0
+Portugal,24,DF,Samú Costa,2000-11-27,25,Mallorca,Royal Spanish Football Federation,6,0
+Portugal,25,DF,Nuno Mendes,2002-06-19,23,Paris Saint-Germain,French Football Federation,44,1
+Portugal,26,FW,Francisco Conceição,2002-12-14,23,Juventus,Italian Football Federation,17,4
+Uzbekistan,1,GK,Utkir Yusupov,1991-01-04,35,Navbahor Namangan,Uzbekistan Football Association,40,0
+Uzbekistan,2,DF,Abdukodir Khusanov,2004-02-29,22,Manchester City,The Football Association,27,0
+Uzbekistan,3,DF,Khojiakbar Alijonov,1997-04-19,29,Pakhtakor,Uzbekistan Football Association,40,2
+Uzbekistan,4,DF,Farrukh Sayfiev,1991-01-17,35,Neftchi Fergana,Uzbekistan Football Association,46,1
+Uzbekistan,5,DF,Rustam Ashurmatov,1996-07-07,29,Esteghlal,Football Federation Islamic Republic of Iran,49,1
+Uzbekistan,6,MF,Akmal Mozgovoy,1999-04-02,27,Pakhtakor,Uzbekistan Football Association,25,1
+Uzbekistan,7,MF,Otabek Shukurov,1996-06-22,29,Baniyas,United Arab Emirates Football Association,84,9
+Uzbekistan,8,MF,Jamshid Iskanderov,1993-10-16,32,Neftchi Fergana,Uzbekistan Football Association,38,4
+Uzbekistan,9,MF,Odiljon Hamrobekov,1996-02-13,30,Tractor,Football Federation Islamic Republic of Iran,72,1
+Uzbekistan,10,MF,Ruslanbek Jiyanov,2001-06-05,25,Navbahor Namangan,Uzbekistan Football Association,5,0
+Uzbekistan,11,MF,Oston Urunov,2000-12-19,25,Persepolis,Football Federation Islamic Republic of Iran,42,10
+Uzbekistan,12,GK,Abduvohid Nematov,2001-03-20,25,Nasaf,Uzbekistan Football Association,8,0
+Uzbekistan,13,DF,Sherzod Nasrullaev,1998-07-23,27,Nasaf,Uzbekistan Football Association,31,2
+Uzbekistan,14,FW,Eldor Shomurodov,1995-06-29,30,İstanbul Başakşehir,Turkish Football Federation,92,44
+Uzbekistan,15,DF,Umar Eshmurodov,1992-11-30,33,Nasaf,Uzbekistan Football Association,29,0
+Uzbekistan,16,GK,Botirali Ergashev,1995-06-23,30,Neftchi Fergana,Uzbekistan Football Association,2,0
+Uzbekistan,17,MF,Dostonbek Khamdamov,1996-07-24,29,Pakhtakor,Uzbekistan Football Association,34,5
+Uzbekistan,18,DF,Abdulla Abdullaev,1997-09-01,28,Dibba,United Arab Emirates Football Association,17,0
+Uzbekistan,19,MF,Azizjon Ganiev,1998-02-22,28,Al Bataeh,United Arab Emirates Football Association,19,0
+Uzbekistan,20,FW,Azizbek Amonov,1997-10-30,28,Dinamo Samarqand,Uzbekistan Football Association,12,2
+Uzbekistan,21,FW,Igor Sergeev,1993-04-30,33,Persepolis,Football Federation Islamic Republic of Iran,83,25
+Uzbekistan,22,MF,Abbosbek Fayzullaev,2003-10-03,22,İstanbul Başakşehir,Turkish Football Federation,32,9
+Uzbekistan,23,MF,Sherzod Esanov,2003-02-01,23,Bukhara,Uzbekistan Football Association,1,0
+Uzbekistan,24,DF,Bekhruz Karimov,2007-08-07,18,Surkhon Termiz,Uzbekistan Football Association,2,0
+Uzbekistan,25,DF,Avazbek Ulmasaliev,2000-03-27,26,AGMK,Uzbekistan Football Association,0,0
+Uzbekistan,26,DF,Jakhongir Urozov,2004-01-18,22,Dinamo Samarqand,Uzbekistan Football Association,4,0
+Croatia,1,GK,Dominik Livaković,1995-01-09,31,Dinamo Zagreb,Croatian Football Federation,75,0
+Croatia,2,DF,Josip Stanišić,2000-04-02,26,Bayern Munich,German Football Association,31,0
+Croatia,3,DF,Marin Pongračić,1997-09-11,28,Fiorentina,Italian Football Federation,20,0
+Croatia,4,DF,Joško Gvardiol,2002-01-23,24,Manchester City,The Football Association,48,4
+Croatia,5,DF,Duje Ćaleta-Car,1996-09-17,29,Real Sociedad,Royal Spanish Football Federation,38,1
+Croatia,6,DF,Josip Šutalo,2000-02-28,26,Ajax,Royal Dutch Football Association,33,0
+Croatia,7,MF,Nikola Moro,1998-03-12,28,Bologna,Italian Football Federation,10,0
+Croatia,8,MF,Mateo Kovačić,1994-05-06,32,Manchester City,The Football Association,113,5
+Croatia,9,FW,Andrej Kramarić,1991-06-19,34,TSG Hoffenheim,German Football Association,116,36
+Croatia,10,MF,Luka Modrić,1985-09-09,40,Milan,Italian Football Federation,198,29
+Croatia,11,FW,Ante Budimir,1991-07-22,34,Osasuna,Royal Spanish Football Federation,38,6
+Croatia,12,GK,Ivor Pandur,2000-03-25,26,Hull City,The Football Association,0,0
+Croatia,13,MF,Nikola Vlašić,1997-10-04,28,Torino,Italian Football Federation,63,10
+Croatia,14,FW,Ivan Perišić,1989-02-02,37,PSV Eindhoven,Royal Dutch Football Association,154,38
+Croatia,15,MF,Mario Pašalić,1995-02-09,31,Atalanta,Italian Football Federation,85,12
+Croatia,16,MF,Martin Baturina,2003-02-16,23,Como,Italian Football Federation,19,1
+Croatia,17,MF,Petar Sučić,2003-10-25,22,Inter Milan,Italian Football Federation,17,1
+Croatia,18,DF,Kristijan Jakić,1997-05-14,29,FC Augsburg,German Football Association,17,2
+Croatia,19,MF,Toni Fruk,2001-03-09,25,Rijeka,Croatian Football Federation,7,1
+Croatia,20,FW,Igor Matanović,2003-03-31,23,SC Freiburg,German Football Association,9,2
+Croatia,21,MF,Luka Sučić,2002-09-08,23,Real Sociedad,Royal Spanish Football Federation,21,1
+Croatia,22,DF,Luka Vušković,2007-02-24,19,Hamburger SV,German Football Association,5,1
+Croatia,23,GK,Dominik Kotarski,2000-02-10,26,Copenhagen,Danish Football Association,4,0
+Croatia,24,FW,Marco Pašalić,2000-09-14,25,Orlando City SC,United States Soccer Federation,15,1
+Croatia,25,DF,Martin Erlić,1998-01-24,28,Midtjylland,Danish Football Association,13,1
+Croatia,26,FW,Petar Musa,1998-03-04,28,FC Dallas,United States Soccer Federation,11,1
+England,1,GK,Jordan Pickford,1994-03-07,32,Everton,The Football Association,84,0
+England,2,DF,Ezri Konsa,1997-10-23,28,Aston Villa,The Football Association,20,1
+England,3,DF,Nico O'Reilly,2005-03-21,21,Manchester City,The Football Association,5,0
+England,4,MF,Declan Rice,1999-01-14,27,Arsenal,The Football Association,73,7
+England,5,DF,John Stones,1994-05-28,32,Manchester City,The Football Association,89,3
+England,6,DF,Marc Guéhi,2000-07-13,25,Manchester City,The Football Association,29,1
+England,7,FW,Bukayo Saka,2001-09-05,24,Arsenal,The Football Association,49,14
+England,8,MF,Elliot Anderson,2002-11-06,23,Nottingham Forest,The Football Association,9,0
+England,9,FW,Harry Kane,1993-07-28,32,Bayern Munich,German Football Association,114,79
+England,10,MF,Jude Bellingham,2003-06-29,22,Real Madrid,Royal Spanish Football Federation,48,6
+England,11,FW,Marcus Rashford,1997-10-31,28,Barcelona,Royal Spanish Football Federation,72,18
+England,12,DF,Trevoh Chalobah,1999-07-05,26,Chelsea,The Football Association,1,0
+England,13,GK,Dean Henderson,1997-03-12,29,Crystal Palace,The Football Association,5,0
+England,14,MF,Jordan Henderson,1990-06-17,35,Brentford,The Football Association,90,3
+England,15,DF,Dan Burn,1992-05-09,34,Newcastle United,The Football Association,8,0
+England,16,MF,Kobbie Mainoo,2005-04-19,21,Manchester United,The Football Association,14,0
+England,17,MF,Morgan Rogers,2002-07-26,23,Aston Villa,The Football Association,15,1
+England,18,FW,Anthony Gordon,2001-02-24,25,Newcastle United,The Football Association,19,3
+England,19,FW,Ollie Watkins,1995-12-30,30,Aston Villa,The Football Association,22,7
+England,20,FW,Noni Madueke,2002-03-10,24,Arsenal,The Football Association,11,1
+England,21,MF,Eberechi Eze,1998-06-29,27,Arsenal,The Football Association,17,3
+England,22,FW,Ivan Toney,1996-03-16,30,Al-Ahli,Saudi Arabian Football Federation,8,1
+England,23,GK,James Trafford,2002-10-10,23,Manchester City,The Football Association,2,0
+England,24,DF,Reece James,1999-12-08,26,Chelsea,The Football Association,24,1
+England,25,DF,Djed Spence,2000-08-09,25,Tottenham Hotspur,The Football Association,6,0
+England,26,DF,Jarell Quansah,2003-01-29,23,Bayer Leverkusen,German Football Association,3,0
+Ghana,1,GK,Lawrence Ati-Zigi,1996-11-29,29,St. Gallen,Swiss Football Association,29,0
+Ghana,2,DF,Alidu Seidu,2000-06-04,26,Rennes,French Football Federation,24,1
+Ghana,3,MF,Caleb Yirenkyi,2006-01-15,20,Nordsjælland,Danish Football Association,11,1
+Ghana,4,DF,Jonas Adjetey,2003-12-13,22,VfL Wolfsburg,German Football Association,10,0
+Ghana,5,MF,Thomas Partey,1993-06-13,32,Villarreal,Royal Spanish Football Federation,57,15
+Ghana,6,DF,Abdul Mumin,1998-06-06,28,Rayo Vallecano,Royal Spanish Football Federation,5,0
+Ghana,7,FW,Abdul Fatawu,2004-03-08,22,Leicester City,The Football Association,28,3
+Ghana,8,MF,Kwasi Sibo,1998-06-24,27,Oviedo,Royal Spanish Football Federation,8,0
+Ghana,9,FW,Jordan Ayew,1991-09-11,34,Leicester City,The Football Association,120,34
+Ghana,10,FW,Brandon Thomas-Asante,1998-12-29,27,Coventry City,The Football Association,8,1
+Ghana,11,MF,Antoine Semenyo,2000-01-07,26,Manchester City,The Football Association,34,3
+Ghana,12,GK,Joseph Anang,2000-06-08,26,St Patrick's Athletic,Football Association of Ireland,1,0
+Ghana,13,FW,Christopher Bonsu Baah,2004-12-14,21,Al-Qadsiah,Saudi Arabian Football Federation,9,0
+Ghana,14,DF,Gideon Mensah,1998-07-18,27,Auxerre,French Football Federation,40,0
+Ghana,15,MF,Elisha Owusu,1997-11-07,28,Auxerre,French Football Federation,20,0
+Ghana,16,GK,Benjamin Asare,1992-07-13,33,Hearts of Oak,Ghana Football Association,11,0
+Ghana,17,DF,Abdul Rahman Baba,1994-07-02,31,PAOK,Hellenic Football Federation,51,1
+Ghana,18,DF,Jerome Opoku,1998-10-14,27,İstanbul Başakşehir,Turkish Football Federation,11,1
+Ghana,19,FW,Iñaki Williams,1994-06-15,31,Athletic Bilbao,Royal Spanish Football Federation,26,2
+Ghana,20,MF,Augustine Boakye,2000-11-03,25,Saint-Étienne,French Football Federation,0,0
+Ghana,21,DF,Kojo Peprah Oppong,2004-06-04,22,Nice,French Football Federation,4,0
+Ghana,22,FW,Kamaldeen Sulemana,2002-02-15,24,Atalanta,Italian Football Federation,28,1
+Ghana,23,DF,Derrick Luckassen,1995-07-03,30,Pafos,Cyprus Football Association,1,0
+Ghana,24,FW,Ernest Nuamah,2003-11-01,22,Lyon,French Football Federation,18,4
+Ghana,25,FW,Prince Kwabena Adu,2003-09-23,22,Viktoria Plzeň,Football Association of the Czech Republic,5,0
+Ghana,26,DF,Marvin Senaya,2001-01-28,25,Auxerre,French Football Federation,2,0
+Panama,1,GK,Luis Mejía,1991-03-16,35,Nacional,Uruguayan Football Association,56,0
+Panama,2,DF,César Blackman,1998-04-02,28,Slovan Bratislava,Slovak Football Association,40,3
+Panama,3,DF,José Córdoba,2001-06-03,25,Norwich City,The Football Association,32,1
+Panama,4,DF,Fidel Escobar,1995-01-09,31,Saprissa,Costa Rican Football Federation,99,4
+Panama,5,DF,Edgardo Fariña,2001-10-19,24,Pari Nizhny Novgorod,Russian Football Union,18,0
+Panama,6,MF,Cristian Martínez,1997-02-06,29,Ironi Kiryat Shmona,Israel Football Association,66,2
+Panama,7,MF,José Luis Rodríguez,1998-06-19,27,Juárez,Mexican Football Federation,70,8
+Panama,8,MF,Adalberto Carrasquilla,1998-11-28,27,Pumas UNAM,Mexican Football Federation,73,3
+Panama,9,FW,Tomás Rodríguez,1999-03-09,27,Saprissa,Costa Rican Football Federation,13,4
+Panama,10,MF,Ismael Díaz,1997-05-12,29,León,Mexican Football Federation,57,17
+Panama,11,MF,Yoel Bárcenas,1993-10-23,32,Mazatlán,Mexican Football Federation,104,10
+Panama,12,GK,César Samudio,1994-02-23,32,Marathón,National Autonomous Federation of Football of Honduras,5,0
+Panama,13,DF,Jiovany Ramos,1997-01-26,29,Puerto Cabello,Venezuelan Football Federation,23,2
+Panama,14,DF,Carlos Harvey,2000-02-03,26,Minnesota United FC,United States Soccer Federation,28,3
+Panama,15,DF,Eric Davis,1991-03-31,35,Plaza Amador,Panamanian Football Federation,107,9
+Panama,16,DF,Andrés Andrade,1998-10-16,27,LASK,Austrian Football Association,50,1
+Panama,17,FW,José Fajardo,1993-08-18,32,Universidad Católica,Ecuadorian Football Federation,68,17
+Panama,18,FW,Cecilio Waterman,1991-04-13,35,Universidad de Concepción,Football Federation of Chile,55,15
+Panama,19,MF,Alberto Quintero,1987-12-18,38,Plaza Amador,Panamanian Football Federation,141,7
+Panama,20,MF,Aníbal Godoy,1990-02-10,36,San Diego FC,United States Soccer Federation,159,4
+Panama,21,MF,César Yanis,1996-01-28,30,Cobresal,Football Federation of Chile,56,5
+Panama,22,GK,Orlando Mosquera,1994-12-25,31,Al-Fayha,Saudi Arabian Football Federation,48,0
+Panama,23,DF,Michael Amir Murillo,1996-02-11,30,Beşiktaş,Turkish Football Federation,94,9
+Panama,24,FW,Azarias Londoño,2001-06-21,24,Universidad Católica,Ecuadorian Football Federation,11,0
+Panama,25,DF,Roderick Miller,1992-04-03,34,Turan Tovuz,Association of Football Federations of Azerbaijan,50,2
+Panama,26,DF,Jorge Gutiérrez,1998-09-01,27,Deportivo La Guaira,Venezuelan Football Federation,18,0
